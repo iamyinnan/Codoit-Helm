@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-subagent-spawn-in-process",
+  "name": "@codoit/cdh-subagent-spawn-in-process",
   "description": "In-process spawn subagent backend: runs a fresh child agent on ctx.agents",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/subagent/subagent-spawn-in-process"
   },
   "type": "module",
@@ -32,29 +32,29 @@
   ],
   "license": "MIT",
   "peerDependencies": {
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-subagent": "workspace:^",
-    "@deepseek-ai/dsh-subagent-in-process-driver": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-subagent": "workspace:^",
+    "@codoit/cdh-subagent-in-process-driver": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "workspace:^"
+    "@codoit/schemastery": "workspace:^"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis-plugin-loader": "workspace:^",
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-agent-loop": "workspace:^",
-    "@deepseek-ai/dsh-agent-loop-testkit": "workspace:^",
-    "@deepseek-ai/dsh-bash-local": "workspace:^",
-    "@deepseek-ai/dsh-subprocess-local": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-llm-deepseek": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-subagent": "workspace:^",
-    "@deepseek-ai/dsh-subagent-in-process-driver": "workspace:^",
-    "@deepseek-ai/dsh-tool-bash": "workspace:^",
-    "@deepseek-ai/dsh-tool-subagent": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cordis-plugin-loader": "workspace:^",
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-agent-loop": "workspace:^",
+    "@codoit/cdh-agent-loop-testkit": "workspace:^",
+    "@codoit/cdh-bash-local": "workspace:^",
+    "@codoit/cdh-subprocess-local": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-llm-deepseek": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-subagent": "workspace:^",
+    "@codoit/cdh-subagent-in-process-driver": "workspace:^",
+    "@codoit/cdh-tool-bash": "workspace:^",
+    "@codoit/cdh-tool-subagent": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   }
 }

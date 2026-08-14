@@ -1,13 +1,13 @@
 /**
- * Package-owned invariant companion for `@deepseek-ai/dsh-tmux-context`.
- * @module @deepseek-ai/dsh-tmux-context/invariant
+ * Package-owned invariant companion for `@codoit/cdh-tmux-context`.
+ * @module @codoit/cdh-tmux-context/invariant
  */
 
 /* jscpd:ignore-start */
-import type { Context } from '@deepseek-ai/cordis'
-import type { InvariantInstaller } from '@deepseek-ai/dsh-invariants'
+import type { Context } from '@codoit/cordis'
+import type { InvariantInstaller } from '@codoit/cdh-invariants'
 
-const PACKAGE_NAME = '@deepseek-ai/dsh-tmux-context'
+const PACKAGE_NAME = '@codoit/cdh-tmux-context'
 
 /** Cordis companion plugin name. */
 export const name = 'tmux-context-invariant'

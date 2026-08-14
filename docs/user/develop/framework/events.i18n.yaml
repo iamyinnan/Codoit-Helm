@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/user/develop/framework/events.md
-events.md: 1d9fe5c8f5068de6ad8b2abaa85cf67be35c8459
-events.zh.md: 8bb9447a270cc2db966b1e01298a831a60a1b9c1
+events.md: 97a73ad20aa78c1331463e52879aadf5cdc3df5c
+events.zh.md: f46d043c5e0af5898d89dd59e7c849e88bedd0da

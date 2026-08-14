@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-client-hmr
+# @codoit/cdh-client-hmr
 
 English | [中文](README.zh.md)
 

@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-settings
+# @codoit/cdh-settings
 
 [English](README.md) | 中文
 

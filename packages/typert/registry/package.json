@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-typert-registry",
+  "name": "@codoit/cdh-typert-registry",
   "description": "Runtime registry for generated package reflection and Zod schemas",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/typert/registry"
   },
   "type": "module",
@@ -33,7 +33,7 @@
     "./src/*": "./src/*",
     "./package.json": "./package.json"
   },
-  "dsh": {
+  "codoit": {
     "client": {
       "inject": [],
       "platform": "web",
@@ -53,15 +53,15 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "@deepseek-ai/dsh-typert-protocol": "workspace:^",
+    "@codoit/cdh-typert-protocol": "workspace:^",
     "zod": "^4.4.3"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   }
 }

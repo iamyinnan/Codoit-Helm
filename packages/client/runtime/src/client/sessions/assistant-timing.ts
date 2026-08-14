@@ -2,13 +2,13 @@
 // history fold derive AssistantTiming from the same step/start -> first token
 // delta -> assistant/message sequence.
 
-import { isTokenDelta } from '@deepseek-ai/dsh-llm/message'
-import type { SessionEvent } from '@deepseek-ai/dsh-session/types'
+import { isTokenDelta } from '@codoit/cdh-llm/message'
+import type { SessionEvent } from '@codoit/cdh-session/types'
 import type { AssistantTiming } from './conversation.ts'
 
-// The first-token predicate lives beside the StreamChunk type in dsh-llm;
+// The first-token predicate lives beside the StreamChunk type in cdh-llm;
 // re-exported here so Chat Definitions keep their client-runtime import.
-export { isTokenDelta } from '@deepseek-ai/dsh-llm/message'
+export { isTokenDelta } from '@codoit/cdh-llm/message'
 
 /** Pre-finalize timing boundaries for one assistant step (start + first token). */
 export interface AssistantStepMetadata {

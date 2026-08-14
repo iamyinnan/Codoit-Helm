@@ -1,13 +1,13 @@
 /**
- * Package-owned invariant companion for `@deepseek-ai/dsh-client-connection`.
- * @module @deepseek-ai/dsh-client-connection/invariant
+ * Package-owned invariant companion for `@codoit/cdh-client-connection`.
+ * @module @codoit/cdh-client-connection/invariant
  */
 
 /* jscpd:ignore-start */
-import type { Context } from '@deepseek-ai/cordis'
-import type { InvariantInstaller } from '@deepseek-ai/dsh-invariants'
+import type { Context } from '@codoit/cordis'
+import type { InvariantInstaller } from '@codoit/cdh-invariants'
 
-const PACKAGE_NAME = '@deepseek-ai/dsh-client-connection'
+const PACKAGE_NAME = '@codoit/cdh-client-connection'
 
 /** Cordis companion plugin name. */
 export const name = 'client-connection-invariant'

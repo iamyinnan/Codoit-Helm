@@ -1,10 +1,10 @@
-import { createUserMessage } from '@deepseek-ai/dsh-llm'
+import { createUserMessage } from '@codoit/cdh-llm'
 import { describe, expect, it, vi } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import type { ContentBlock } from '@deepseek-ai/dsh-llm'
-import SessionStore, { Session, SessionId, type SessionEvent } from '@deepseek-ai/dsh-session'
-import * as TimeInvariant from '@deepseek-ai/dsh-time-context/invariant'
-import InvariantRegistry from '@deepseek-ai/dsh-invariants'
+import { Context } from '@codoit/cordis'
+import type { ContentBlock } from '@codoit/cdh-llm'
+import SessionStore, { Session, SessionId, type SessionEvent } from '@codoit/cdh-session'
+import * as TimeInvariant from '@codoit/cdh-time-context/invariant'
+import InvariantRegistry from '@codoit/cdh-invariants'
 
 const SECOND = Date.parse('2026-07-14T00:00:00Z')
 

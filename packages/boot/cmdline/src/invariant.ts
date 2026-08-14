@@ -1,12 +1,12 @@
 /**
- * Package-owned invariant companion for `@deepseek-ai/dsh-cmdline`.
- * @module @deepseek-ai/dsh-cmdline/invariant
+ * Package-owned invariant companion for `@codoit/cdh-cmdline`.
+ * @module @codoit/cdh-cmdline/invariant
  */
 
-import type { Context } from '@deepseek-ai/cordis'
-import type { InvariantInstaller } from '@deepseek-ai/dsh-invariants'
+import type { Context } from '@codoit/cordis'
+import type { InvariantInstaller } from '@codoit/cdh-invariants'
 
-const PACKAGE_NAME = '@deepseek-ai/dsh-cmdline'
+const PACKAGE_NAME = '@codoit/cdh-cmdline'
 
 /** Cordis companion plugin name. */
 export const name = 'cmdline-invariant'

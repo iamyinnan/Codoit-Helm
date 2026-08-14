@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import SessionStore, { Session, SessionId } from '@deepseek-ai/dsh-session'
-import * as HookInvariant from '@deepseek-ai/dsh-hook-protocol/invariant'
-import InvariantRegistry from '@deepseek-ai/dsh-invariants'
+import { Context } from '@codoit/cordis'
+import SessionStore, { Session, SessionId } from '@codoit/cdh-session'
+import * as HookInvariant from '@codoit/cdh-hook-protocol/invariant'
+import InvariantRegistry from '@codoit/cdh-invariants'
 
 async function setup(): Promise<Context> {
   const ctx = new Context()

@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-workflow-worker-thread",
+  "name": "@codoit/cdh-workflow-worker-thread",
   "description": "worker-thread workflow engine: executes model-written orchestration scripts off the host event loop, bridging agent() calls back to ctx.subagents",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/workflow/workflow-worker-thread"
   },
   "type": "module",
@@ -37,33 +37,33 @@
   ],
   "license": "MIT",
   "peerDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-brand": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-subagent": "workspace:^",
-    "@deepseek-ai/dsh-tools": "workspace:^",
-    "@deepseek-ai/dsh-workflow": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-brand": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-subagent": "workspace:^",
+    "@codoit/cdh-tools": "workspace:^",
+    "@codoit/cdh-workflow": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "workspace:^"
+    "@codoit/schemastery": "workspace:^"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-agent-loop": "workspace:^",
-    "@deepseek-ai/dsh-agent-loop-testkit": "workspace:^",
-    "@deepseek-ai/dsh-brand": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-subagent": "workspace:^",
-    "@deepseek-ai/dsh-subagent-spawn-in-process": "workspace:^",
-    "@deepseek-ai/dsh-system-prompt": "workspace:^",
-    "@deepseek-ai/dsh-tools": "workspace:^",
-    "@deepseek-ai/dsh-workflow": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^",
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-agent-loop": "workspace:^",
+    "@codoit/cdh-agent-loop-testkit": "workspace:^",
+    "@codoit/cdh-brand": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-subagent": "workspace:^",
+    "@codoit/cdh-subagent-spawn-in-process": "workspace:^",
+    "@codoit/cdh-system-prompt": "workspace:^",
+    "@codoit/cdh-tools": "workspace:^",
+    "@codoit/cdh-workflow": "workspace:^",
+    "@codoit/cordis": "workspace:^",
     "tsx": "^4.19.2"
   }
 }

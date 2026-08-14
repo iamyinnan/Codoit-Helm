@@ -1,16 +1,16 @@
 /**
- * `@deepseek-ai/dsh-web-search-perplexity`: registers a Perplexity-backed
+ * `@codoit/cdh-web-search-perplexity`: registers a Perplexity-backed
  * `WebSearchProvider` with `ctx.web`. A function/namespace plugin (NOT a
  * default-export service): it registers INTO the seam's provider registry, like
- * `@deepseek-ai/dsh-llm-deepseek` registers an adapter into `ctx.llm`.
+ * `@codoit/cdh-llm-deepseek` registers an adapter into `ctx.llm`.
  *
- * @module @deepseek-ai/dsh-web-search-perplexity
+ * @module @codoit/cdh-web-search-perplexity
  */
 
-import type { Context } from '@deepseek-ai/cordis'
-import { launchEnvironmentOf } from '@deepseek-ai/dsh-launch-environment'
-import z from '@deepseek-ai/schemastery'
-import type {} from '@deepseek-ai/dsh-web'
+import type { Context } from '@codoit/cordis'
+import { launchEnvironmentOf } from '@codoit/cdh-launch-environment'
+import z from '@codoit/schemastery'
+import type {} from '@codoit/cdh-web'
 import { PerplexitySearchProvider, PERPLEXITY_DEFAULT_BASE_URL, PERPLEXITY_DEFAULT_MAX_TOKENS, PERPLEXITY_DEFAULT_MODEL } from './provider.ts'
 
 export {

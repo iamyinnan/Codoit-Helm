@@ -16,12 +16,12 @@ import type {
   SDKMessage,
   SDKSystemMessage,
 } from '@anthropic-ai/claude-agent-sdk'
-import { Context } from '@deepseek-ai/cordis'
+import { Context } from '@codoit/cordis'
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import SubagentRuntime from '@deepseek-ai/dsh-subagent'
-import type { SubprocessHandle, SubprocessSpawnSpec } from '@deepseek-ai/dsh-subprocess'
-import LocalSubprocessRuntime from '@deepseek-ai/dsh-subprocess-local'
+import type { Agent } from '@codoit/cdh-agent'
+import SubagentRuntime from '@codoit/cdh-subagent'
+import type { SubprocessHandle, SubprocessSpawnSpec } from '@codoit/cdh-subprocess'
+import LocalSubprocessRuntime from '@codoit/cdh-subprocess-local'
 import * as claudeCode from '../src/index.ts'
 import {
   startMessagesFixture,
@@ -80,8 +80,8 @@ const claudeBin = join(
   platformRoot,
   process.platform === 'win32' ? 'claude.exe' : 'claude',
 )
-const settingsModel = 'dsh-settings-inheritance-marker'
-const fakeKey = 'dsh-fake-anthropic-key'
+const settingsModel = 'cdh-settings-inheritance-marker'
+const fakeKey = 'cdh-fake-anthropic-key'
 
 const roots: string[] = []
 const fixtures: MessagesFixture[] = []
@@ -126,7 +126,7 @@ async function realHarness(behavior: MessagesBehavior): Promise<{
   readonly harness: RealHarness
   readonly fixture: MessagesFixture
 }> {
-  const root = mkdtempSync(join(tmpdir(), 'dsh-claude-code-real-'))
+  const root = mkdtempSync(join(tmpdir(), 'cdh-claude-code-real-'))
   roots.push(root)
   const workspace = join(root, 'workspace')
   const claudeConfig = join(root, 'claude-config')
@@ -244,9 +244,9 @@ describe('real Claude Agent SDK 0.3.220 and its distributed Claude Code 2.1.220 
     expect(initMessage?.claude_code_version).toBe('2.1.220')
     if (process.platform === 'win32') {
       expect(harness.spawnSpecs[0]?.argv.slice(0, 6)).toEqual([
-        'cmd.exe', '/d', '/v:off', '/s', '/c', '%DSH_CLAUDE_CODE_EXECUTABLE%',
+        'cmd.exe', '/d', '/v:off', '/s', '/c', '%CDH_CLAUDE_CODE_EXECUTABLE%',
       ])
-      const batchExecutable = harness.spawnSpecs[0]?.env?.DSH_CLAUDE_CODE_EXECUTABLE
+      const batchExecutable = harness.spawnSpecs[0]?.env?.CDH_CLAUDE_CODE_EXECUTABLE
       expect(batchExecutable?.startsWith('"')).toBe(true)
       expect(batchExecutable?.endsWith('"')).toBe(true)
       expect(batchExecutable?.slice(1, -1).toLowerCase())

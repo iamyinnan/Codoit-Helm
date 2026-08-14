@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-subagent-acp",
+  "name": "@codoit/cdh-subagent-acp",
   "description": "Out-of-process ACP subagent backend: drives a child agent in a spawned subprocess over the Agent Client Protocol",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/subagent/subagent-acp"
   },
   "type": "module",
@@ -32,30 +32,30 @@
   ],
   "license": "MIT",
   "peerDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-subagent": "workspace:^",
-    "@deepseek-ai/dsh-subprocess": "workspace:^",
-    "@deepseek-ai/dsh-timeout": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-subagent": "workspace:^",
+    "@codoit/cdh-subprocess": "workspace:^",
+    "@codoit/cdh-timeout": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   },
   "dependencies": {
     "@agentclientprotocol/sdk": "0.25.1",
-    "@deepseek-ai/schemastery": "workspace:^"
+    "@codoit/schemastery": "workspace:^"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis-plugin-loader": "workspace:^",
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-loader-smoke": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-subagent": "workspace:^",
-    "@deepseek-ai/dsh-subprocess": "workspace:^",
-    "@deepseek-ai/dsh-subprocess-local": "workspace:^",
-    "@deepseek-ai/dsh-timeout": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cordis-plugin-loader": "workspace:^",
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-loader-smoke": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-subagent": "workspace:^",
+    "@codoit/cdh-subprocess": "workspace:^",
+    "@codoit/cdh-subprocess-local": "workspace:^",
+    "@codoit/cdh-timeout": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   }
 }

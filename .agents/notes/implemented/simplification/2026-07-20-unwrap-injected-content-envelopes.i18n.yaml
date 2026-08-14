@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-07-20-unwrap-injected-content-envelopes.md
-2026-07-20-unwrap-injected-content-envelopes.md: c1a7376c0c9ba737daf4e35af5808afb74aa3026
-2026-07-20-unwrap-injected-content-envelopes.zh.md: 3b1644636b9938836debe224a12bbdefb7f743ff
+2026-07-20-unwrap-injected-content-envelopes.md: c903d385d96e5d8ad54e4d4278b483d7dadc33ea
+2026-07-20-unwrap-injected-content-envelopes.zh.md: 5dea2ef200d8b8e044433442024eac4c61e6cd1f

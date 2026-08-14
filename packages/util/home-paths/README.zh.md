@@ -1,20 +1,20 @@
-# dsh-home-paths
+# cdh-home-paths
 
 [English](README.md) | 中文
 
-DeepSeek Harness 用户数据的共享文件系统路径辅助工具。
+Codoit-Helm 用户数据的共享文件系统路径辅助工具。
 
-## DSH 主目录
+## Codoit-Helm 主目录
 
-`resolveDshHome()` 解析 DeepSeek Harness 的单根主目录。优先级从高到低为：显式配置的路径、`$DSH_HOME`、`~/.dsh`。harness 将所有用户数据保存在同一根目录下。
+`resolveCodoitHome()` 解析 Codoit-Helm 的单根主目录。优先级从高到低为：显式配置的路径、`$CDH_HOME`、`~/.codoit`。harness 将所有用户数据保存在同一根目录下。
 
-`dshHomePath(...segments)` 使用 Node 的平台路径规则，将子路径段拼接到解析后的主目录下。不传入任何路径段时，返回主目录本身。
+`codoitHomePath(...segments)` 使用 Node 的平台路径规则，将子路径段拼接到解析后的主目录下。不传入任何路径段时，返回主目录本身。
 
-`dshHomeDisplay()` 以符号方式表示当前根目录，用于面向用户的路径：默认主目录表示为 `~/.dsh`，任何已配置的主目录表示为 `$DSH_HOME`。它绝不会泄露机器的绝对路径。
+`codoitHomeDisplay()` 以符号方式表示当前根目录，用于面向用户的路径：默认主目录表示为 `~/.codoit`，任何已配置的主目录表示为 `$CDH_HOME`。它绝不会泄露机器的绝对路径。
 
-`DSH_HOME_DIR_NAME` 定义默认用户数据目录名：`.dsh`。
+`CDH_HOME_DIR_NAME` 定义默认用户数据目录名：`.codoit`。
 
-`defaultDshHome()` 使用 Node 的平台路径规则，将操作系统主目录与 `.dsh` 拼接，并返回默认 DeepSeek Harness 主目录。
+`defaultCodoitHome()` 使用 Node 的平台路径规则，将操作系统主目录与 `.codoit` 拼接，并返回默认 Codoit-Helm 主目录。
 
 `expandHomePath()` 使用操作系统主目录展开 `~`、`~/...` 和 Windows 风格的 `~\...` 前缀。它会保留非波浪号路径和 `~user/...` 原样不变。
 

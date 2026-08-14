@@ -1,16 +1,16 @@
 # Keyless twin of product-subagent-both.cordis.yml: preserve both product
 # tools while replacing only the external model adapter.
 - id: base
-  name: '@deepseek-ai/cordis-plugin-include'
+  name: '@codoit/cordis-plugin-include'
   config:
     path: ./cordis.yml
     patches:
       - id: llm-deepseek
-        name: '@deepseek-ai/dsh-llm-deepseek'
+        name: '@codoit/cdh-llm-deepseek'
         disabled: true
       - insert:
           - id: llm-replay
-            name: '@deepseek-ai/dsh-llm-replay'
+            name: '@codoit/cdh-llm-replay'
             config:
               providers:
                 - id: deepseek-official
@@ -19,18 +19,18 @@
                     - id: deepseek-v4-flash
                     - id: deepseek-v4-pro
           - id: subagent-codex
-            name: '@deepseek-ai/dsh-subagent-codex'
+            name: '@codoit/cdh-subagent-codex'
           - id: subagent-claude-code
-            name: '@deepseek-ai/dsh-subagent-claude-code'
+            name: '@codoit/cdh-subagent-claude-code'
           - id: tool-subagent-codex
-            name: '@deepseek-ai/dsh-tool-subagent'
+            name: '@codoit/cdh-tool-subagent'
             config:
               provider: codex
               toolName: subagent_codex
               enableRunInBackground: false
               maxDepth: provider-managed
           - id: tool-subagent-claude-code
-            name: '@deepseek-ai/dsh-tool-subagent'
+            name: '@codoit/cdh-tool-subagent'
             config:
               provider: claude-code
               toolName: subagent_claude_code

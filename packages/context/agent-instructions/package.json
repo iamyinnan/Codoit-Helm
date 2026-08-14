@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-agent-instructions",
+  "name": "@codoit/cdh-agent-instructions",
   "description": "Workspace context loader for AGENTS.md/CLAUDE.md instruction files",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/context/agent-instructions"
   },
   "type": "module",
@@ -32,32 +32,32 @@
   ],
   "license": "MIT",
   "peerDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-fs": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-home-paths": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-tools": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-fs": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-home-paths": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-tools": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "workspace:^"
+    "@codoit/schemastery": "workspace:^"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis-plugin-loader": "workspace:^",
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-agent-loop": "workspace:^",
-    "@deepseek-ai/dsh-fs": "workspace:^",
-    "@deepseek-ai/dsh-fs-local": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-llm-deepseek": "workspace:^",
-    "@deepseek-ai/dsh-home-paths": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-system-prompt": "workspace:^",
-    "@deepseek-ai/dsh-tool-fs": "workspace:^",
-    "@deepseek-ai/dsh-tools": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cordis-plugin-loader": "workspace:^",
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-agent-loop": "workspace:^",
+    "@codoit/cdh-fs": "workspace:^",
+    "@codoit/cdh-fs-local": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-llm-deepseek": "workspace:^",
+    "@codoit/cdh-home-paths": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-system-prompt": "workspace:^",
+    "@codoit/cdh-tool-fs": "workspace:^",
+    "@codoit/cdh-tools": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   }
 }

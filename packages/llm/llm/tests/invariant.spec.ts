@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import LlmRuntime, { CallId, LlmAdapter } from '@deepseek-ai/dsh-llm'
-import type { GenerateOptions, StreamChunk } from '@deepseek-ai/dsh-llm'
-import * as LlmInvariant from '@deepseek-ai/dsh-llm/invariant'
-import InvariantRegistry from '@deepseek-ai/dsh-invariants'
+import { Context } from '@codoit/cordis'
+import LlmRuntime, { CallId, LlmAdapter } from '@codoit/cdh-llm'
+import type { GenerateOptions, StreamChunk } from '@codoit/cdh-llm'
+import * as LlmInvariant from '@codoit/cdh-llm/invariant'
+import InvariantRegistry from '@codoit/cdh-invariants'
 
 async function setup(): Promise<Context> {
   const ctx = new Context()

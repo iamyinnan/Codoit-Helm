@@ -8,20 +8,20 @@
  */
 
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import AgentRegistry from '@deepseek-ai/dsh-agent'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import SessionStore from '@deepseek-ai/dsh-session'
-import type { Session } from '@deepseek-ai/dsh-session'
-import UserQuestionService from '@deepseek-ai/dsh-user-questions'
-import { CommandId } from '@deepseek-ai/dsh-commands/brand'
+import { Context } from '@codoit/cordis'
+import AgentRegistry from '@codoit/cdh-agent'
+import type { Agent } from '@codoit/cdh-agent'
+import SessionStore from '@codoit/cdh-session'
+import type { Session } from '@codoit/cdh-session'
+import UserQuestionService from '@codoit/cdh-user-questions'
+import { CommandId } from '@codoit/cdh-commands/brand'
 // Side-effect type imports: the knob-event SessionEventMap merges.
-import type {} from '@deepseek-ai/dsh-permission-presets'
-import type {} from '@deepseek-ai/dsh-sandbox-policy'
-import type {} from '@deepseek-ai/dsh-user-approval'
-import type { ApiProxy, RpcRequest } from '@deepseek-ai/dsh-host-apiproxy/api'
-import { RpcId } from '@deepseek-ai/dsh-host-apiproxy/api/rpc'
-import { createApiProxy } from '@deepseek-ai/dsh-host-apiproxy'
+import type {} from '@codoit/cdh-permission-presets'
+import type {} from '@codoit/cdh-sandbox-policy'
+import type {} from '@codoit/cdh-user-approval'
+import type { ApiProxy, RpcRequest } from '@codoit/cdh-host-apiproxy/api'
+import { RpcId } from '@codoit/cdh-host-apiproxy/api/rpc'
+import { createApiProxy } from '@codoit/cdh-host-apiproxy'
 
 let nextRpc = 1
 function request<P>(payload: P): RpcRequest<P> {

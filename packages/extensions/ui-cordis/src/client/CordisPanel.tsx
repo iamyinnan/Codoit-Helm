@@ -5,11 +5,11 @@ import type { ButtonHTMLAttributes, ReactNode } from 'react'
 import {
   IconCheckOutline16, IconCloseOutline16, IconCordisPluginOutline14, IconPlayOutline16,
   IconStopFill16, IconTrashOutline16, Tooltip,
-} from '@deepseek-ai/dsh-client-ui-primitives'
-import type { InjectFace, PropsLocale, PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots'
-import type {} from '@deepseek-ai/dsh-client-ui-sidebar/client'
-import type { CordisRunActivity } from '@deepseek-ai/dsh-cordis-client-runner/client'
-import type { SessionId } from '@deepseek-ai/dsh-client-connection/client'
+} from '@codoit/cdh-client-ui-primitives'
+import type { InjectFace, PropsLocale, PropsRuntime } from '@codoit/cdh-client-ui-slots'
+import type {} from '@codoit/cdh-client-ui-sidebar/client'
+import type { CordisRunActivity } from '@codoit/cdh-cordis-client-runner/client'
+import type { SessionId } from '@codoit/cdh-client-connection/client'
 import type { CordisInventoryRow } from './dynamic-port.ts'
 import type { CordisPanelFace } from './slots.ts'
 import type { CordisKey } from './locales.ts'

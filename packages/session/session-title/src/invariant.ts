@@ -1,14 +1,14 @@
 /**
- * Package-owned invariant companion for `@deepseek-ai/dsh-session-title`.
- * @module @deepseek-ai/dsh-session-title/invariant
+ * Package-owned invariant companion for `@codoit/cdh-session-title`.
+ * @module @codoit/cdh-session-title/invariant
  */
 
 /* jscpd:ignore-start */
-import type { Context } from '@deepseek-ai/cordis'
-import type { InvariantFailure, InvariantInstaller } from '@deepseek-ai/dsh-invariants'
-import type { SessionEvent } from '@deepseek-ai/dsh-session'
+import type { Context } from '@codoit/cordis'
+import type { InvariantFailure, InvariantInstaller } from '@codoit/cdh-invariants'
+import type { SessionEvent } from '@codoit/cdh-session'
 
-const PACKAGE_NAME = '@deepseek-ai/dsh-session-title'
+const PACKAGE_NAME = '@codoit/cdh-session-title'
 
 /** Cordis companion plugin name. */
 export const name = 'session-title-invariant'

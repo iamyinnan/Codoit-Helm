@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
+# side as of the last confirmed-consistent state. Both languages carry equal authority;
+# after editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-14-codoit-helm-repository-rename.md
+2026-08-14-codoit-helm-repository-rename.md: 809083cfdcd4a1fa24d6b1a3c2d3cb3280486b80
+2026-08-14-codoit-helm-repository-rename.zh.md: a547f7418f9f9560caef7a5b2a63cbeca4051b69

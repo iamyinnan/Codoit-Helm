@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
+# side as of the last confirmed-consistent state. Both languages carry equal authority;
+# after editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-06-bundled-cdh-badge-skill.md
+2026-08-06-bundled-cdh-badge-skill.md: 6f0a6f4b6c008ec8d38ae898d0bcdfba2df4e257
+2026-08-06-bundled-cdh-badge-skill.zh.md: 40a4ca171b7b95cf14d47b4784524db46c3809f4

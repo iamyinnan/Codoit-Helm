@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-07-19-persisted-same-session-goal-domain.md
-2026-07-19-persisted-same-session-goal-domain.md: bc6c9ec14c16b20bc8434bac0f1eb6070ea8920d
-2026-07-19-persisted-same-session-goal-domain.zh.md: 43f2269baaeb367e6e464f188ad163ee7f9d7667
+2026-07-19-persisted-same-session-goal-domain.md: eb3aca8b4e6b311d7a107252f07b53ae3268975b
+2026-07-19-persisted-same-session-goal-domain.zh.md: df8a5488f1b1eaa77b5df7ff43a2301e65d1cb31

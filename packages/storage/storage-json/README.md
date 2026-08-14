@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-storage-json
+# @codoit/cdh-storage-json
 
 English | [中文](README.zh.md)
 

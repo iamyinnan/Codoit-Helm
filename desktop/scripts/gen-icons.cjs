@@ -1,7 +1,7 @@
 /**
  * Generates desktop/build/icon.icns (plus the intermediate iconset PNGs) from
- * the repo's web favicon: the whale mark in white on the DeepSeek brand blue
- * rounded square. Rasterizes the composed SVG with macOS QuickLook
+ * the repo's web favicon: the helmet mark in white on the brand blue rounded
+ * square. Rasterizes the composed SVG with macOS QuickLook
  * (`qlmanage`), resizes with `sips`, and assembles the .icns with `iconutil`
  * — three tools every macOS ships, no Electron involvement.
  *
@@ -24,20 +24,20 @@ const MARK_OFFSET = (CANVAS - MARK_SIZE) / 2
 const BRAND_BLUE = '#4D6BFE'
 const SIZES = [16, 32, 64, 128, 256, 512, 1024]
 
-/** Extract the whale path's `d` attribute from the web favicon. */
-function readWhalePath() {
+/** Extract the helmet mark's path attributes from the web favicon. */
+function readMarkPath() {
   const svg = fs.readFileSync(FAVICON_PATH, 'utf8')
-  const match = svg.match(/<path[^>]*\bd="([^"]+)"/u)
-  if (!match) throw new Error(`no path element with a d attribute in ${FAVICON_PATH}`)
+  const match = svg.match(/<path\b([^>]*)>/u)
+  if (!match) throw new Error(`no path element in ${FAVICON_PATH}`)
   return match[1]
 }
 
-/** Compose the app-icon SVG: rounded brand-blue square with the white whale. */
-function composeIconSvg(whalePath) {
+/** Compose the app-icon SVG: rounded brand-blue square with the white helmet mark. */
+function composeIconSvg(markAttrs) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${CANVAS}" height="${CANVAS}" viewBox="0 0 ${CANVAS} ${CANVAS}">
 <rect width="${CANVAS}" height="${CANVAS}" rx="${Math.round(CANVAS * 0.224)}" fill="${BRAND_BLUE}"/>
 <g transform="translate(${MARK_OFFSET} ${MARK_OFFSET}) scale(${MARK_SCALE})">
-<path d="${whalePath}" fill="#FFFFFF"/>
+<path ${markAttrs} fill="#FFFFFF"/>
 </g>
 </svg>
 `
@@ -49,7 +49,7 @@ function run(cmd, args) {
 
 function buildIcns() {
   fs.mkdirSync(BUILD_DIR, { recursive: true })
-  const svg = composeIconSvg(readWhalePath())
+  const svg = composeIconSvg(readMarkPath())
   const svgPath = path.join(BUILD_DIR, 'icon.svg')
   fs.writeFileSync(svgPath, svg)
 

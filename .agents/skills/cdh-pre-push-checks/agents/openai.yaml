@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codoit-Helm Pre-Push Checks"
+  short_description: "Run the relevant Codoit-Helm checks before push"
+  default_prompt: "Use $cdh-pre-push-checks before pushing this Codoit-Helm branch."

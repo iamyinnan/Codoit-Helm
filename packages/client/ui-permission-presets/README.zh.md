@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-client-ui-permission-presets
+# @codoit/cdh-client-ui-permission-presets
 
 [English](README.md) | 中文
 

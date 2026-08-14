@@ -1,13 +1,13 @@
 /**
- * Package-owned invariant companion for `@deepseek-ai/dsh-client-ui-input-trigger`.
- * @module @deepseek-ai/dsh-client-ui-input-trigger/invariant
+ * Package-owned invariant companion for `@codoit/cdh-client-ui-input-trigger`.
+ * @module @codoit/cdh-client-ui-input-trigger/invariant
  */
 
 /* jscpd:ignore-start */
-import type { Context } from '@deepseek-ai/cordis'
-import type { InvariantInstaller } from '@deepseek-ai/dsh-invariants'
+import type { Context } from '@codoit/cordis'
+import type { InvariantInstaller } from '@codoit/cdh-invariants'
 
-const PACKAGE_NAME = '@deepseek-ai/dsh-client-ui-input-trigger'
+const PACKAGE_NAME = '@codoit/cdh-client-ui-input-trigger'
 
 /** Cordis companion plugin name. */
 export const name = 'client-ui-input-trigger-invariant'

@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-storage-sqlite
+# @codoit/cdh-storage-sqlite
 
 [English](README.md) | 中文
 

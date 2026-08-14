@@ -4,13 +4,13 @@
  * product methods, current thread/turn association, unattended approval
  * responses, and terminal-answer selection.
  *
- * @module @deepseek-ai/dsh-subagent-codex/wire
+ * @module @codoit/cdh-subagent-codex/wire
  */
 
 import type { Readable, Writable } from 'node:stream'
-import type { ContentBlock } from '@deepseek-ai/dsh-llm'
-import type { SubagentResult } from '@deepseek-ai/dsh-subagent'
-import { JsonRpcLineTransport } from '@deepseek-ai/dsh-sdk-protocol'
+import type { ContentBlock } from '@codoit/cdh-llm'
+import type { SubagentResult } from '@codoit/cdh-subagent'
+import { JsonRpcLineTransport } from '@codoit/cdh-sdk-protocol'
 
 type JsonObject = Record<string, unknown>
 
@@ -132,8 +132,8 @@ export class CodexAppServerWire {
   async initialize(signal: AbortSignal): Promise<void> {
     object(await this.guarded(this.transport.request('initialize', {
       clientInfo: {
-        name: 'deepseek-harness',
-        title: 'DeepSeek Harness',
+        name: 'codoit-helm',
+        title: 'Codoit-Helm',
         version: '0.0.1',
       },
       capabilities: {

@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-user-approval
+# @codoit/cdh-user-approval
 
 [English](README.md) | 中文
 

@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import { SessionId } from '@deepseek-ai/dsh-session'
-import JobRegistry, { JobId } from '@deepseek-ai/dsh-jobs'
-import type { JobDoneListener, JobSnapshot } from '@deepseek-ai/dsh-jobs'
-import * as JobsInvariant from '@deepseek-ai/dsh-jobs/invariant'
-import InvariantRegistry from '@deepseek-ai/dsh-invariants'
+import { Context } from '@codoit/cordis'
+import type { Agent } from '@codoit/cdh-agent'
+import { SessionId } from '@codoit/cdh-session'
+import JobRegistry, { JobId } from '@codoit/cdh-jobs'
+import type { JobDoneListener, JobSnapshot } from '@codoit/cdh-jobs'
+import * as JobsInvariant from '@codoit/cdh-jobs/invariant'
+import InvariantRegistry from '@codoit/cdh-invariants'
 
 const BASE: JobSnapshot = {
   id: JobId('bash-1'),

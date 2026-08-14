@@ -2,19 +2,19 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { Context } from '@deepseek-ai/cordis'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import { assembleContextFor } from '@deepseek-ai/dsh-agent'
-import AgentLoop from '@deepseek-ai/dsh-agent-loop'
-import { mountAgentLoopTestDependencies } from '@deepseek-ai/dsh-agent-loop-testkit'
-import { CallId, LlmAdapter } from '@deepseek-ai/dsh-llm'
-import type { GenerateOptions, StreamChunk } from '@deepseek-ai/dsh-llm'
-import { SessionId } from '@deepseek-ai/dsh-session'
-import type { SessionEvent } from '@deepseek-ai/dsh-session'
-import JsonlSessionPersistence from '@deepseek-ai/dsh-session-persistence-jsonl'
-import SubagentRuntime from '@deepseek-ai/dsh-subagent'
-import * as SubagentSpawn from '@deepseek-ai/dsh-subagent-spawn-in-process'
-import * as control from '@deepseek-ai/dsh-tool-subagent-control'
+import { Context } from '@codoit/cordis'
+import type { Agent } from '@codoit/cdh-agent'
+import { assembleContextFor } from '@codoit/cdh-agent'
+import AgentLoop from '@codoit/cdh-agent-loop'
+import { mountAgentLoopTestDependencies } from '@codoit/cdh-agent-loop-testkit'
+import { CallId, LlmAdapter } from '@codoit/cdh-llm'
+import type { GenerateOptions, StreamChunk } from '@codoit/cdh-llm'
+import { SessionId } from '@codoit/cdh-session'
+import type { SessionEvent } from '@codoit/cdh-session'
+import JsonlSessionPersistence from '@codoit/cdh-session-persistence-jsonl'
+import SubagentRuntime from '@codoit/cdh-subagent'
+import * as SubagentSpawn from '@codoit/cdh-subagent-spawn-in-process'
+import * as control from '@codoit/cdh-tool-subagent-control'
 import { textResponse } from '../../../core/agent-loop/tests/mock-adapter.ts'
 import * as tool from '../src/index.ts'
 
@@ -48,7 +48,7 @@ afterEach(async () => {
 async function setup(options: { load?: boolean; config?: tool.Config } = {}) {
   const ctx = new Context()
   await mountAgentLoopTestDependencies(ctx)
-  const root = mkdtempSync(join(tmpdir(), 'dsh-tool-subagent-report-'))
+  const root = mkdtempSync(join(tmpdir(), 'cdh-tool-subagent-report-'))
   await ctx.plugin(JsonlSessionPersistence, { root })
   await ctx.plugin(AgentLoop, { agents: [] })
   await ctx.plugin(SubagentRuntime)
@@ -131,7 +131,7 @@ async function sectionNames(ctx: Context, agent: Agent): Promise<string[]> {
   return assembly.sections.map(section => section.name)
 }
 
-describe('dsh-tool-subagent-report', () => {
+describe('cdh-tool-subagent-report', () => {
   it('registers report only in continuable child scopes', async () => {
     const { ctx, parent } = await setup()
     expect(ctx.tools.schemas().map(schema => schema.name)).not.toContain('report')
@@ -540,7 +540,7 @@ function userTexts(events: readonly SessionEvent[]): string[] {
     : [])
 }
 
-describe('dsh-tool-subagent-report result independence', () => {
+describe('cdh-tool-subagent-report result independence', () => {
   it('does not report a final assistant answer automatically or create Jobs', async () => {
     const { ctx, parent, adapter } = await setup()
     const { started } = await startChild(ctx, parent)

@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-typert-loader
+# @codoit/cdh-typert-loader
 
 [English](README.md) | 中文
 

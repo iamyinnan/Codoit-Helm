@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-host-directory-picker
+# @codoit/cdh-host-directory-picker
 
 English | [中文](README.zh.md)
 

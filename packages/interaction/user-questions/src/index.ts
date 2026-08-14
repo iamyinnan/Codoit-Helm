@@ -1,17 +1,17 @@
 /**
  * Service Definition for the user-questions capability seam (`ctx.userQuestions`): a UI-backed service for
  * pausing an agent tool call until the human answers a question. The model-
- * facing tool lives in `@deepseek-ai/dsh-tool-ask-user`; UI packages provide
+ * facing tool lives in `@codoit/cdh-tool-ask-user`; UI packages provide
  * the single active provider.
  *
- * @module @deepseek-ai/dsh-user-questions
+ * @module @codoit/cdh-user-questions
  */
 
-import { Context, Service } from '@deepseek-ai/cordis'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import { HarnessError } from '@deepseek-ai/dsh-llm'
+import { Context, Service } from '@codoit/cordis'
+import type { Agent } from '@codoit/cdh-agent'
+import { HarnessError } from '@codoit/cdh-llm'
 
-declare module '@deepseek-ai/cordis' {
+declare module '@codoit/cordis' {
   interface Context {
     userQuestions: UserQuestionService
   }

@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-workflow",
+  "name": "@codoit/cdh-workflow",
   "description": "Workflow capability seam: ctx.workflowEngine service, run vocabulary, and workflow/* events",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/workflow/workflow"
   },
   "type": "module",
@@ -37,19 +37,19 @@
   ],
   "license": "MIT",
   "peerDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-brand": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-brand": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-brand": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-brand": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   }
 }

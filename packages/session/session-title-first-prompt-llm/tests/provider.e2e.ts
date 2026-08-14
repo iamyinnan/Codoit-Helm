@@ -1,11 +1,11 @@
-import { createUserMessage } from '@deepseek-ai/dsh-llm'
+import { createUserMessage } from '@codoit/cdh-llm'
 import { afterEach, describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import LlmRuntime from '@deepseek-ai/dsh-llm'
-import * as LlmDeepSeek from '@deepseek-ai/dsh-llm-deepseek'
-import SessionStore, { SessionId } from '@deepseek-ai/dsh-session'
-import SessionTitleService from '@deepseek-ai/dsh-session-title'
-import * as FirstMessageTitleProvider from '@deepseek-ai/dsh-session-title-first-prompt-llm'
+import { Context } from '@codoit/cordis'
+import LlmRuntime from '@codoit/cdh-llm'
+import * as LlmDeepSeek from '@codoit/cdh-llm-deepseek'
+import SessionStore, { SessionId } from '@codoit/cdh-session'
+import SessionTitleService from '@codoit/cdh-session-title'
+import * as FirstMessageTitleProvider from '@codoit/cdh-session-title-first-prompt-llm'
 
 const contexts: Context[] = []
 

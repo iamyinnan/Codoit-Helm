@@ -1,11 +1,11 @@
-import { createUserMessage } from '@deepseek-ai/dsh-llm'
+import { createUserMessage } from '@codoit/cdh-llm'
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import { SessionId, type SessionEvent } from '@deepseek-ai/dsh-session'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import AgentLoop from '@deepseek-ai/dsh-agent-loop'
-import { mountAgentLoopTestDependencies } from '@deepseek-ai/dsh-agent-loop-testkit'
-import * as ToolTodo from '@deepseek-ai/dsh-tool-todo'
+import { Context } from '@codoit/cordis'
+import { SessionId, type SessionEvent } from '@codoit/cdh-session'
+import type { Agent } from '@codoit/cdh-agent'
+import AgentLoop from '@codoit/cdh-agent-loop'
+import { mountAgentLoopTestDependencies } from '@codoit/cdh-agent-loop-testkit'
+import * as ToolTodo from '@codoit/cdh-tool-todo'
 import { MockAdapter, textResponse, toolCallResponse } from '../../../core/agent-loop/tests/mock-adapter.ts'
 
 /**

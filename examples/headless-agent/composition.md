@@ -8,85 +8,85 @@ The headless snapshot composition combines the real DeepSeek adapter and coding 
 ```mermaid
 flowchart LR
   cfg["examples/headless-agent<br/>cordis.yml"]
-  plugin_headless_settings["settings<br/>@deepseek-ai/dsh-settings-file"]
+  plugin_headless_settings["settings<br/>@codoit/cdh-settings-file"]
   cfg --> plugin_headless_settings
-  plugin_headless_credentials["credentials<br/>@deepseek-ai/dsh-credentials-local"]
+  plugin_headless_credentials["credentials<br/>@codoit/cdh-credentials-local"]
   cfg --> plugin_headless_credentials
-  plugin_headless_llm_deepseek["llm-deepseek<br/>@deepseek-ai/dsh-llm-deepseek"]
+  plugin_headless_llm_deepseek["llm-deepseek<br/>@codoit/cdh-llm-deepseek"]
   cfg --> plugin_headless_llm_deepseek
-  plugin_headless_subprocess["subprocess<br/>@deepseek-ai/dsh-subprocess-local"]
+  plugin_headless_subprocess["subprocess<br/>@codoit/cdh-subprocess-local"]
   cfg --> plugin_headless_subprocess
-  plugin_headless_bash["bash<br/>@deepseek-ai/dsh-bash-local"]
+  plugin_headless_bash["bash<br/>@codoit/cdh-bash-local"]
   cfg --> plugin_headless_bash
-  plugin_headless_agent_spine["agent-spine<br/>@deepseek-ai/dsh-agent-spine-demo"]
+  plugin_headless_agent_spine["agent-spine<br/>@codoit/cdh-agent-spine-demo"]
   cfg --> plugin_headless_agent_spine
-  plugin_headless_persistence["persistence<br/>@deepseek-ai/dsh-session-persistence-jsonl"]
+  plugin_headless_persistence["persistence<br/>@codoit/cdh-session-persistence-jsonl"]
   cfg --> plugin_headless_persistence
-  plugin_headless_checkpoint_policy["checkpoint-policy<br/>@deepseek-ai/dsh-session-checkpoint-policy"]
+  plugin_headless_checkpoint_policy["checkpoint-policy<br/>@codoit/cdh-session-checkpoint-policy"]
   cfg --> plugin_headless_checkpoint_policy
-  plugin_headless_token_meter["token-meter<br/>@deepseek-ai/dsh-token-meter"]
+  plugin_headless_token_meter["token-meter<br/>@codoit/cdh-token-meter"]
   cfg --> plugin_headless_token_meter
-  plugin_headless_compaction_basic["compaction-basic<br/>@deepseek-ai/dsh-compaction-basic"]
+  plugin_headless_compaction_basic["compaction-basic<br/>@codoit/cdh-compaction-basic"]
   cfg --> plugin_headless_compaction_basic
-  plugin_headless_session_projection["session-projection<br/>@deepseek-ai/dsh-session-projection"]
+  plugin_headless_session_projection["session-projection<br/>@codoit/cdh-session-projection"]
   cfg --> plugin_headless_session_projection
-  plugin_headless_subagent["subagent<br/>@deepseek-ai/dsh-subagent"]
+  plugin_headless_subagent["subagent<br/>@codoit/cdh-subagent"]
   cfg --> plugin_headless_subagent
-  plugin_headless_subagent_spawn_in_process["subagent-spawn-in-process<br/>@deepseek-ai/dsh-subagent-spawn-in-process"]
+  plugin_headless_subagent_spawn_in_process["subagent-spawn-in-process<br/>@codoit/cdh-subagent-spawn-in-process"]
   cfg --> plugin_headless_subagent_spawn_in_process
-  plugin_headless_subagent_fork_in_process["subagent-fork-in-process<br/>@deepseek-ai/dsh-subagent-fork-in-process"]
+  plugin_headless_subagent_fork_in_process["subagent-fork-in-process<br/>@codoit/cdh-subagent-fork-in-process"]
   cfg --> plugin_headless_subagent_fork_in_process
-  plugin_headless_tool_subagent_control["tool-subagent-control<br/>@deepseek-ai/dsh-tool-subagent-control"]
+  plugin_headless_tool_subagent_control["tool-subagent-control<br/>@codoit/cdh-tool-subagent-control"]
   cfg --> plugin_headless_tool_subagent_control
-  plugin_headless_tool_subagent_report["tool-subagent-report<br/>@deepseek-ai/dsh-tool-subagent-report"]
+  plugin_headless_tool_subagent_report["tool-subagent-report<br/>@codoit/cdh-tool-subagent-report"]
   cfg --> plugin_headless_tool_subagent_report
-  plugin_headless_tool_subagent["tool-subagent<br/>@deepseek-ai/dsh-tool-subagent"]
+  plugin_headless_tool_subagent["tool-subagent<br/>@codoit/cdh-tool-subagent"]
   cfg --> plugin_headless_tool_subagent
-  plugin_headless_tool_subagent_fork["tool-subagent-fork<br/>@deepseek-ai/dsh-tool-subagent"]
+  plugin_headless_tool_subagent_fork["tool-subagent-fork<br/>@codoit/cdh-tool-subagent"]
   cfg --> plugin_headless_tool_subagent_fork
-  plugin_headless_workflow_worker_thread["workflow-worker-thread<br/>@deepseek-ai/dsh-workflow-worker-thread"]
+  plugin_headless_workflow_worker_thread["workflow-worker-thread<br/>@codoit/cdh-workflow-worker-thread"]
   cfg --> plugin_headless_workflow_worker_thread
-  plugin_headless_tool_workflow["tool-workflow<br/>@deepseek-ai/dsh-tool-workflow"]
+  plugin_headless_tool_workflow["tool-workflow<br/>@codoit/cdh-tool-workflow"]
   cfg --> plugin_headless_tool_workflow
-  plugin_headless_tool_ralph["tool-ralph<br/>@deepseek-ai/dsh-tool-ralph"]
+  plugin_headless_tool_ralph["tool-ralph<br/>@codoit/cdh-tool-ralph"]
   cfg --> plugin_headless_tool_ralph
-  plugin_headless_tool_todo["tool-todo<br/>@deepseek-ai/dsh-tool-todo"]
+  plugin_headless_tool_todo["tool-todo<br/>@codoit/cdh-tool-todo"]
   cfg --> plugin_headless_tool_todo
-  plugin_headless_fs_local["fs-local<br/>@deepseek-ai/dsh-fs-local"]
+  plugin_headless_fs_local["fs-local<br/>@codoit/cdh-fs-local"]
   cfg --> plugin_headless_fs_local
-  plugin_headless_fs_observation_policy["fs-observation-policy<br/>@deepseek-ai/dsh-fs-observation-policy"]
+  plugin_headless_fs_observation_policy["fs-observation-policy<br/>@codoit/cdh-fs-observation-policy"]
   cfg --> plugin_headless_fs_observation_policy
-  plugin_headless_tool_fs["tool-fs<br/>@deepseek-ai/dsh-tool-fs"]
+  plugin_headless_tool_fs["tool-fs<br/>@codoit/cdh-tool-fs"]
   cfg --> plugin_headless_tool_fs
 ```
 
 | Plugin id | Package / module |
 | --- | --- |
-| `settings` | `@deepseek-ai/dsh-settings-file` |
-| `credentials` | `@deepseek-ai/dsh-credentials-local` |
-| `llm-deepseek` | `@deepseek-ai/dsh-llm-deepseek` |
-| `subprocess` | `@deepseek-ai/dsh-subprocess-local` |
-| `bash` | `@deepseek-ai/dsh-bash-local` |
-| `agent-spine` | `@deepseek-ai/dsh-agent-spine-demo` |
-| `persistence` | `@deepseek-ai/dsh-session-persistence-jsonl` |
-| `checkpoint-policy` | `@deepseek-ai/dsh-session-checkpoint-policy` |
-| `token-meter` | `@deepseek-ai/dsh-token-meter` |
-| `compaction-basic` | `@deepseek-ai/dsh-compaction-basic` |
-| `session-projection` | `@deepseek-ai/dsh-session-projection` |
-| `subagent` | `@deepseek-ai/dsh-subagent` |
-| `subagent-spawn-in-process` | `@deepseek-ai/dsh-subagent-spawn-in-process` |
-| `subagent-fork-in-process` | `@deepseek-ai/dsh-subagent-fork-in-process` |
-| `tool-subagent-control` | `@deepseek-ai/dsh-tool-subagent-control` |
-| `tool-subagent-report` | `@deepseek-ai/dsh-tool-subagent-report` |
-| `tool-subagent` | `@deepseek-ai/dsh-tool-subagent` |
-| `tool-subagent-fork` | `@deepseek-ai/dsh-tool-subagent` |
-| `workflow-worker-thread` | `@deepseek-ai/dsh-workflow-worker-thread` |
-| `tool-workflow` | `@deepseek-ai/dsh-tool-workflow` |
-| `tool-ralph` | `@deepseek-ai/dsh-tool-ralph` |
-| `tool-todo` | `@deepseek-ai/dsh-tool-todo` |
-| `fs-local` | `@deepseek-ai/dsh-fs-local` |
-| `fs-observation-policy` | `@deepseek-ai/dsh-fs-observation-policy` |
-| `tool-fs` | `@deepseek-ai/dsh-tool-fs` |
+| `settings` | `@codoit/cdh-settings-file` |
+| `credentials` | `@codoit/cdh-credentials-local` |
+| `llm-deepseek` | `@codoit/cdh-llm-deepseek` |
+| `subprocess` | `@codoit/cdh-subprocess-local` |
+| `bash` | `@codoit/cdh-bash-local` |
+| `agent-spine` | `@codoit/cdh-agent-spine-demo` |
+| `persistence` | `@codoit/cdh-session-persistence-jsonl` |
+| `checkpoint-policy` | `@codoit/cdh-session-checkpoint-policy` |
+| `token-meter` | `@codoit/cdh-token-meter` |
+| `compaction-basic` | `@codoit/cdh-compaction-basic` |
+| `session-projection` | `@codoit/cdh-session-projection` |
+| `subagent` | `@codoit/cdh-subagent` |
+| `subagent-spawn-in-process` | `@codoit/cdh-subagent-spawn-in-process` |
+| `subagent-fork-in-process` | `@codoit/cdh-subagent-fork-in-process` |
+| `tool-subagent-control` | `@codoit/cdh-tool-subagent-control` |
+| `tool-subagent-report` | `@codoit/cdh-tool-subagent-report` |
+| `tool-subagent` | `@codoit/cdh-tool-subagent` |
+| `tool-subagent-fork` | `@codoit/cdh-tool-subagent` |
+| `workflow-worker-thread` | `@codoit/cdh-workflow-worker-thread` |
+| `tool-workflow` | `@codoit/cdh-tool-workflow` |
+| `tool-ralph` | `@codoit/cdh-tool-ralph` |
+| `tool-todo` | `@codoit/cdh-tool-todo` |
+| `fs-local` | `@codoit/cdh-fs-local` |
+| `fs-observation-policy` | `@codoit/cdh-fs-observation-policy` |
+| `tool-fs` | `@codoit/cdh-tool-fs` |
 
 Source config: [`examples/headless-agent/cordis.yml`](cordis.yml).
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * Desktop app build pipeline. Produces `release/mac-arm64/DeepSeek Harness.app`
+ * Desktop app build pipeline. Produces `release/mac-arm64/Codoit-Helm.app`
  * (plus a zip) containing:
- *   - dist-dsh/       a standalone deploy of the @deepseek-ai/dsh CLI with its
+ *   - dist-codoit/       a standalone deploy of the @codoit/cdh CLI with its
  *                     production node_modules and the built frontend dist
  *   - node-runtime/   a standalone Node.js v24 runtime (darwin-arm64)
  *   - the Electron shell from this directory, with the generated app icon
@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url'
 const DESKTOP_ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const REPO_ROOT = path.join(DESKTOP_ROOT, '..')
 const CACHE_DIR = path.join(DESKTOP_ROOT, '.cache')
-const DEPLOY_DIR = path.join(DESKTOP_ROOT, 'dist-dsh')
+const DEPLOY_DIR = path.join(DESKTOP_ROOT, 'dist-codoit')
 const NODE_RUNTIME_DIR = path.join(DESKTOP_ROOT, 'node-runtime')
 const BUILD_DIR = path.join(DESKTOP_ROOT, 'build')
 const ICNS_PATH = path.join(BUILD_DIR, 'icon.icns')
@@ -37,7 +37,7 @@ function ensureRepoBuilt() {
   const webDist = path.join(REPO_ROOT, 'apps', 'web', 'dist', 'index.html')
   if (existsSync(cliEntry)) {
     console.log('rebuilding the web frontend (always)')
-    run('pnpm', ['--filter', '@deepseek-ai/dsh-web-frontend', 'run', 'build'], REPO_ROOT)
+    run('pnpm', ['--filter', '@codoit/cdh-web-frontend', 'run', 'build'], REPO_ROOT)
   } else {
     console.log('repository build artifacts missing — running `pnpm build` at the repository root')
     run('pnpm', ['build'], REPO_ROOT)
@@ -112,12 +112,12 @@ function ensureIcon() {
 
 function packageApp() {
   run('npx', ['electron-builder', '--mac', '--arm64'], DESKTOP_ROOT)
-  const appBundle = path.join(DESKTOP_ROOT, 'release', 'mac-arm64', 'DeepSeek Harness.app')
+  const appBundle = path.join(DESKTOP_ROOT, 'release', 'mac-arm64', 'Codoit-Helm.app')
   if (!existsSync(appBundle)) throw new Error(`electron-builder did not produce ${appBundle}`)
   // Ad-hoc deep signature: arm64 macOS executes nothing unsigned, and a
   // consistent identity avoids "damaged app" on first launch.
   run('codesign', ['--force', '--deep', '--sign', '-', appBundle], DESKTOP_ROOT)
-  const dmg = path.join(DESKTOP_ROOT, 'release', 'DeepSeek Harness-0.1.0-rc.5-arm64.dmg')
+  const dmg = path.join(DESKTOP_ROOT, 'release', 'Codoit-Helm-0.1.0-rc.5-arm64.dmg')
   console.log(`\nDONE: ${appBundle}`)
   if (existsSync(dmg)) console.log(`DONE: ${dmg}`)
 }

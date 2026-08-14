@@ -1,11 +1,11 @@
 /** Execution-time authority checks for the model-facing goal tools. */
 
-import type { Context } from '@deepseek-ai/cordis'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import type { GoalView } from '@deepseek-ai/dsh-goal'
-import { HarnessError } from '@deepseek-ai/dsh-llm'
-import type { SessionEvent } from '@deepseek-ai/dsh-session'
-import type { ToolRunContext } from '@deepseek-ai/dsh-tools'
+import type { Context } from '@codoit/cordis'
+import type { Agent } from '@codoit/cdh-agent'
+import type { GoalView } from '@codoit/cdh-goal'
+import { HarnessError } from '@codoit/cdh-llm'
+import type { SessionEvent } from '@codoit/cdh-session'
+import type { ToolRunContext } from '@codoit/cdh-tools'
 
 type TurnStartEvent = Extract<SessionEvent, { type: 'turn/start' }>
 

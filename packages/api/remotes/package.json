@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-api-remotes",
+  "name": "@codoit/cdh-api-remotes",
   "description": "Remote BFF assembly and Host Agent/Session lookup policy",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/api/remotes"
   },
   "type": "module",
@@ -33,10 +33,10 @@
     "./src/*": "./src/*",
     "./package.json": "./package.json"
   },
-  "dsh": {
+  "codoit": {
     "client": {
       "inject": [
-        "@deepseek-ai/dsh-api-gateway"
+        "@codoit/cdh-api-gateway"
       ],
       "platform": "web",
       "immediately": true
@@ -55,42 +55,42 @@
     "lib/types/**/*.d.ts"
   ],
   "dependencies": {
-    "@deepseek-ai/dsh-typert-protocol": "workspace:^"
+    "@codoit/cdh-typert-protocol": "workspace:^"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "workspace:^",
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-api-gateway": "workspace:^",
-    "@deepseek-ai/dsh-commands": "workspace:^",
-    "@deepseek-ai/dsh-credentials": "workspace:^",
-    "@deepseek-ai/dsh-goal": "workspace:^",
-    "@deepseek-ai/dsh-cordis-host-runner": "workspace:^",
-    "@deepseek-ai/dsh-host-plugin-inventory": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-agent-presets": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-message-feedback": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-session-persistence": "workspace:^",
-    "@deepseek-ai/dsh-settings": "workspace:^",
-    "@deepseek-ai/dsh-typert-registry": "workspace:^"
+    "@codoit/cordis": "workspace:^",
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-api-gateway": "workspace:^",
+    "@codoit/cdh-commands": "workspace:^",
+    "@codoit/cdh-credentials": "workspace:^",
+    "@codoit/cdh-goal": "workspace:^",
+    "@codoit/cdh-cordis-host-runner": "workspace:^",
+    "@codoit/cdh-host-plugin-inventory": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-agent-presets": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-message-feedback": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-session-persistence": "workspace:^",
+    "@codoit/cdh-settings": "workspace:^",
+    "@codoit/cdh-typert-registry": "workspace:^"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-api-gateway": "workspace:^",
-    "@deepseek-ai/dsh-commands": "workspace:^",
-    "@deepseek-ai/dsh-credentials": "workspace:^",
-    "@deepseek-ai/dsh-goal": "workspace:^",
-    "@deepseek-ai/dsh-cordis-host-runner": "workspace:^",
-    "@deepseek-ai/dsh-host-plugin-inventory": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-agent-presets": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-message-feedback": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-session-persistence": "workspace:^",
-    "@deepseek-ai/dsh-settings": "workspace:^",
-    "@deepseek-ai/dsh-typert-registry": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-api-gateway": "workspace:^",
+    "@codoit/cdh-commands": "workspace:^",
+    "@codoit/cdh-credentials": "workspace:^",
+    "@codoit/cdh-goal": "workspace:^",
+    "@codoit/cdh-cordis-host-runner": "workspace:^",
+    "@codoit/cdh-host-plugin-inventory": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-agent-presets": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-message-feedback": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-session-persistence": "workspace:^",
+    "@codoit/cdh-settings": "workspace:^",
+    "@codoit/cdh-typert-registry": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   }
 }

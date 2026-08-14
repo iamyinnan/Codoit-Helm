@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-client-ui-subagent
+# @codoit/cdh-client-ui-subagent
 
 English | [中文](README.zh.md)
 

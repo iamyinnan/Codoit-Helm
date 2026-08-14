@@ -1,11 +1,11 @@
 import { describe, expect, expectTypeOf, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import { createUserMessage, CallId, createMessage } from '@deepseek-ai/dsh-llm'
-import type { ContentBlock, Message, TokenUsage } from '@deepseek-ai/dsh-llm'
-import SessionStore, { Session, SessionId, canonicalHeader } from '@deepseek-ai/dsh-session'
-import type { EpochHeader, SessionEvent } from '@deepseek-ai/dsh-session'
-import TokenMeter from '@deepseek-ai/dsh-token-meter'
-import type { TokenMeasurement, TokenMeterConfig } from '@deepseek-ai/dsh-token-meter'
+import { Context } from '@codoit/cordis'
+import { createUserMessage, CallId, createMessage } from '@codoit/cdh-llm'
+import type { ContentBlock, Message, TokenUsage } from '@codoit/cdh-llm'
+import SessionStore, { Session, SessionId, canonicalHeader } from '@codoit/cdh-session'
+import type { EpochHeader, SessionEvent } from '@codoit/cdh-session'
+import TokenMeter from '@codoit/cdh-token-meter'
+import type { TokenMeasurement, TokenMeterConfig } from '@codoit/cdh-token-meter'
 
 function header(model: string, extras: Omit<EpochHeader, 'config'> = {}): EpochHeader {
   return canonicalHeader({ config: { provider: 'mock', model }, ...extras })

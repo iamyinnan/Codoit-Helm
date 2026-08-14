@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-tool-bash",
+  "name": "@codoit/cdh-tool-bash",
   "description": "Model-facing bash tool with optional generic background-job and sandbox-escalation support",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/shell/tool-bash"
   },
   "type": "module",
@@ -32,42 +32,42 @@
   ],
   "license": "MIT",
   "peerDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-shell": "workspace:^",
-    "@deepseek-ai/dsh-shell-env": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-sandbox": "workspace:^",
-    "@deepseek-ai/dsh-sandbox-policy": "workspace:^",
-    "@deepseek-ai/dsh-system-prompt": "workspace:^",
-    "@deepseek-ai/dsh-jobs": "workspace:^",
-    "@deepseek-ai/dsh-tools": "workspace:^",
-    "@deepseek-ai/dsh-user-approval": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-shell": "workspace:^",
+    "@codoit/cdh-shell-env": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-sandbox": "workspace:^",
+    "@codoit/cdh-sandbox-policy": "workspace:^",
+    "@codoit/cdh-system-prompt": "workspace:^",
+    "@codoit/cdh-jobs": "workspace:^",
+    "@codoit/cdh-tools": "workspace:^",
+    "@codoit/cdh-user-approval": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "workspace:^"
+    "@codoit/schemastery": "workspace:^"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-agent": "workspace:^",
-    "@deepseek-ai/dsh-agent-loop": "workspace:^",
-    "@deepseek-ai/dsh-agent-loop-testkit": "workspace:^",
-    "@deepseek-ai/dsh-shell": "workspace:^",
-    "@deepseek-ai/dsh-shell-env": "workspace:^",
-    "@deepseek-ai/dsh-bash-local": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/dsh-llm": "workspace:^",
-    "@deepseek-ai/dsh-subprocess-local": "workspace:^",
-    "@deepseek-ai/dsh-sandbox": "workspace:^",
-    "@deepseek-ai/dsh-sandbox-policy": "workspace:^",
-    "@deepseek-ai/dsh-session": "workspace:^",
-    "@deepseek-ai/dsh-session-persistence-jsonl": "workspace:^",
-    "@deepseek-ai/dsh-system-prompt": "workspace:^",
-    "@deepseek-ai/dsh-jobs": "workspace:^",
-    "@deepseek-ai/dsh-jobs-local": "workspace:^",
-    "@deepseek-ai/dsh-tool-jobs": "workspace:^",
-    "@deepseek-ai/dsh-tools": "workspace:^",
-    "@deepseek-ai/dsh-user-approval": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-agent-loop": "workspace:^",
+    "@codoit/cdh-agent-loop-testkit": "workspace:^",
+    "@codoit/cdh-shell": "workspace:^",
+    "@codoit/cdh-shell-env": "workspace:^",
+    "@codoit/cdh-bash-local": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-subprocess-local": "workspace:^",
+    "@codoit/cdh-sandbox": "workspace:^",
+    "@codoit/cdh-sandbox-policy": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-session-persistence-jsonl": "workspace:^",
+    "@codoit/cdh-system-prompt": "workspace:^",
+    "@codoit/cdh-jobs": "workspace:^",
+    "@codoit/cdh-jobs-local": "workspace:^",
+    "@codoit/cdh-tool-jobs": "workspace:^",
+    "@codoit/cdh-tools": "workspace:^",
+    "@codoit/cdh-user-approval": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   }
 }

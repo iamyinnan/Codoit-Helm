@@ -1,0 +1,60 @@
+{
+  "name": "@codoit/cdh-subagent-cdh-sdk",
+  "description": "Out-of-process SDK subagent backend: drives a child Codoit-Helm runtime subprocess over stdio JSON-RPC through the TypeScript SDK client",
+  "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
+    "directory": "packages/subagent/subagent-cdh-sdk"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./invariant": {
+      "types": "./lib/types/invariant.d.ts",
+      "default": "./lib/invariant.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/invariant.js",
+    "lib/types/**/*.d.ts"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-sdk-client": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-subagent": "workspace:^",
+    "@codoit/cdh-subprocess": "workspace:^",
+    "@codoit/cordis": "workspace:^"
+  },
+  "dependencies": {
+    "@codoit/schemastery": "workspace:^"
+  },
+  "devDependencies": {
+    "@codoit/cordis-plugin-loader": "workspace:^",
+    "@codoit/cdh-agent": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cdh-llm": "workspace:^",
+    "@codoit/cdh-loader-smoke": "workspace:^",
+    "@codoit/cdh-sdk-client": "workspace:^",
+    "@codoit/cdh-sdk-protocol": "workspace:^",
+    "@codoit/cdh-session": "workspace:^",
+    "@codoit/cdh-subagent": "workspace:^",
+    "@codoit/cdh-subprocess": "workspace:^",
+    "@codoit/cordis": "workspace:^"
+  }
+}

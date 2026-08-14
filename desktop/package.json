@@ -1,7 +1,7 @@
 {
-  "name": "deepseek-harness-desktop",
-  "description": "Native macOS desktop app wrapping the DeepSeek Harness web surface: bundles the built dsh CLI, the frontend dist, and a Node runtime, boots `dsh web` on a private port, and opens it in an app window.",
-  "version": "0.1.0-rc.5",
+  "name": "codoit-helm-desktop",
+  "description": "Native macOS desktop app wrapping the Codoit-Helm web surface: bundles the built codoit CLI, the frontend dist, and a Node runtime, boots `codoit web` on a private port, and opens it in an app window.",
+  "version": "0.1.0",
   "private": true,
   "license": "MIT",
   "main": "main.cjs",
@@ -16,8 +16,8 @@
     "electron-builder": "^26.15.3"
   },
   "build": {
-    "appId": "ai.deepseek.harness.desktop",
-    "productName": "DeepSeek Harness",
+    "appId": "dev.codoit.helm",
+    "productName": "Codoit-Helm",
     "asar": true,
     "npmRebuild": false,
     "directories": {
@@ -30,8 +30,8 @@
     ],
     "extraResources": [
       {
-        "from": "dist-dsh",
-        "to": "dsh"
+        "from": "dist-codoit",
+        "to": "codoit"
       },
       {
         "from": "node-runtime",
@@ -51,7 +51,7 @@
       "artifactName": "${productName}-${version}-${arch}.${ext}"
     },
     "dmg": {
-      "title": "DeepSeek Harness",
+      "title": "Codoit-Helm",
       "contents": [
         {
           "x": 140,

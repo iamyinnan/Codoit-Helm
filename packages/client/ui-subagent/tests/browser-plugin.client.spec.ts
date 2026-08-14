@@ -11,17 +11,17 @@
  * projections. Direct driving is deliberate: this spec owns only the
  * source's own contract.
  */
-import { Context } from '@deepseek-ai/cordis'
-import { stubSettingsScope } from '@deepseek-ai/dsh-client-test-runtime'
+import { Context } from '@codoit/cordis'
+import { stubSettingsScope } from '@codoit/cdh-client-test-runtime'
 import { describe, expect, it } from 'vitest'
 import {
   SlotRegistry, type ConversationSnapshot, type SessionId, type SessionListState,
   type SessionSummary, type SubagentAddress,
-} from '@deepseek-ai/dsh-client-runtime/client'
-import type { ComposerChainProps } from '@deepseek-ai/dsh-client-ui-conversation/client'
-import { InputTriggerService } from '@deepseek-ai/dsh-client-ui-input-trigger/client'
-import type { ClientSessionContext, InputTriggerSource } from '@deepseek-ai/dsh-client-ui-input-trigger/client'
-import { apply as applyLocale, inject as localeInject } from '@deepseek-ai/dsh-client-locale/client'
+} from '@codoit/cdh-client-runtime/client'
+import type { ComposerChainProps } from '@codoit/cdh-client-ui-conversation/client'
+import { InputTriggerService } from '@codoit/cdh-client-ui-input-trigger/client'
+import type { ClientSessionContext, InputTriggerSource } from '@codoit/cdh-client-ui-input-trigger/client'
+import { apply as applyLocale, inject as localeInject } from '@codoit/cdh-client-locale/client'
 import {
   SubagentCatalogAction, type SubagentCatalogInjected,
 } from '../src/client/SubagentCatalogAction.tsx'

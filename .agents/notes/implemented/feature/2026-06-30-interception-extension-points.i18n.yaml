@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-06-30-interception-extension-points.md
-2026-06-30-interception-extension-points.md: c16cb0d1f00256477ac79e739be91c8250765514
-2026-06-30-interception-extension-points.zh.md: d362b8b67c81d0d9a039781630d0201dfcff8d9e
+2026-06-30-interception-extension-points.md: 0a52eb4d289a13e23104539919f16d5fb1757ce0
+2026-06-30-interception-extension-points.zh.md: 7b4e2bb524588e58427a205710e43992889988b2

@@ -9,19 +9,19 @@
  */
 
 import { describe, expect, it, vi } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import Loader from '@deepseek-ai/cordis-plugin-loader'
-import { createUserMessage, CallId } from '@deepseek-ai/dsh-llm'
-import type { ContentBlock } from '@deepseek-ai/dsh-llm'
-import { SessionId } from '@deepseek-ai/dsh-session'
-import SystemPrompt from '@deepseek-ai/dsh-system-prompt'
-import ToolRuntime, { defineContentToolFixture } from '@deepseek-ai/dsh-tools'
-import type { ToolDefinition } from '@deepseek-ai/dsh-tools'
-import type { PostToolDecision, ToolExecution, ToolExecutionToken } from '@deepseek-ai/dsh-tools'
-import { SpillLocator, SpillStore } from '@deepseek-ai/dsh-spill'
-import type { SaveTextSpill, SpillRef } from '@deepseek-ai/dsh-spill'
-import * as SpillPolicy from '@deepseek-ai/dsh-spill-policy'
-import { WorkerThreadCodeRuntime } from '@deepseek-ai/dsh-code-runtime-worker-thread'
+import { Context } from '@codoit/cordis'
+import Loader from '@codoit/cordis-plugin-loader'
+import { createUserMessage, CallId } from '@codoit/cdh-llm'
+import type { ContentBlock } from '@codoit/cdh-llm'
+import { SessionId } from '@codoit/cdh-session'
+import SystemPrompt from '@codoit/cdh-system-prompt'
+import ToolRuntime, { defineContentToolFixture } from '@codoit/cdh-tools'
+import type { ToolDefinition } from '@codoit/cdh-tools'
+import type { PostToolDecision, ToolExecution, ToolExecutionToken } from '@codoit/cdh-tools'
+import { SpillLocator, SpillStore } from '@codoit/cdh-spill'
+import type { SaveTextSpill, SpillRef } from '@codoit/cdh-spill'
+import * as SpillPolicy from '@codoit/cdh-spill-policy'
+import { WorkerThreadCodeRuntime } from '@codoit/cdh-code-runtime-worker-thread'
 
 const testToolSignal = new AbortController().signal
 

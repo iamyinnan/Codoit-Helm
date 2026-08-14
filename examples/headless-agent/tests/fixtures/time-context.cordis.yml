@@ -4,16 +4,16 @@
 
 # Managed child-process groups for the bash executor (spawn/kill/output plumbing).
 - id: subprocess
-  name: '@deepseek-ai/dsh-subprocess-local'
+  name: '@codoit/cdh-subprocess-local'
 
 - id: bash
-  name: '@deepseek-ai/dsh-bash-local'
+  name: '@codoit/cdh-bash-local'
 
 - id: time-context
-  name: '@deepseek-ai/dsh-time-context'
+  name: '@codoit/cdh-time-context'
 
 - id: agent-spine
-  name: '@deepseek-ai/dsh-agent-spine-demo'
+  name: '@codoit/cdh-agent-spine-demo'
   config:
     agents:
       - id: main
@@ -24,10 +24,10 @@
     workspaceContext: false
 
 - id: persistence
-  name: '@deepseek-ai/dsh-session-persistence-jsonl'
+  name: '@codoit/cdh-session-persistence-jsonl'
   config:
     root: './.sessions'
     compression: 'none'
 
 - id: checkpoint-policy
-  name: '@deepseek-ai/dsh-session-checkpoint-policy'
+  name: '@codoit/cdh-session-checkpoint-policy'

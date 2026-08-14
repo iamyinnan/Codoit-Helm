@@ -1,18 +1,18 @@
 /**
  * Package-owned relational invariants for the session event log. Load this
- * companion beside `@deepseek-ai/dsh-invariants` to enable the checks.
+ * companion beside `@codoit/cdh-invariants` to enable the checks.
  *
- * @module @deepseek-ai/dsh-session/invariant
+ * @module @codoit/cdh-session/invariant
  */
 
-import type { Context } from '@deepseek-ai/cordis'
-import { assertNever } from '@deepseek-ai/dsh-llm'
-import type { CallId } from '@deepseek-ai/dsh-llm'
-import type { InvariantFailure, InvariantInstaller } from '@deepseek-ai/dsh-invariants'
-import type { Session, SessionEvent } from '@deepseek-ai/dsh-session'
+import type { Context } from '@codoit/cordis'
+import { assertNever } from '@codoit/cdh-llm'
+import type { CallId } from '@codoit/cdh-llm'
+import type { InvariantFailure, InvariantInstaller } from '@codoit/cdh-invariants'
+import type { Session, SessionEvent } from '@codoit/cdh-session'
 import { TOOL_NOT_STARTED } from './repair.ts'
 
-const PACKAGE_NAME = '@deepseek-ai/dsh-session'
+const PACKAGE_NAME = '@codoit/cdh-session'
 
 /** Cordis companion plugin name. */
 export const name = 'session-invariant'

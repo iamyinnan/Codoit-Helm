@@ -1,11 +1,11 @@
-import { Context } from '@deepseek-ai/cordis'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import AgentLoop from '@deepseek-ai/dsh-agent-loop'
-import { mountAgentLoopTestDependencies } from '@deepseek-ai/dsh-agent-loop-testkit'
-import LocalFileSystem from '@deepseek-ai/dsh-fs-local'
-import * as FsPolicy from '@deepseek-ai/dsh-fs-observation-policy'
-import * as ToolFs from '@deepseek-ai/dsh-tool-fs'
-import * as LlmDeepSeek from '@deepseek-ai/dsh-llm-deepseek'
+import { Context } from '@codoit/cordis'
+import type { Agent } from '@codoit/cdh-agent'
+import AgentLoop from '@codoit/cdh-agent-loop'
+import { mountAgentLoopTestDependencies } from '@codoit/cdh-agent-loop-testkit'
+import LocalFileSystem from '@codoit/cdh-fs-local'
+import * as FsPolicy from '@codoit/cdh-fs-observation-policy'
+import * as ToolFs from '@codoit/cdh-tool-fs'
+import * as LlmDeepSeek from '@codoit/cdh-llm-deepseek'
 
 /**
  * Build the real fs-tool stack for with-key e2e tests. Agents have no session

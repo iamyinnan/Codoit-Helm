@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-07-30-private-agent-send.md
-2026-07-30-private-agent-send.md: 43353c309f98eab1bff91b8fbe0c9cfaa2bbc69b
-2026-07-30-private-agent-send.zh.md: a475c39fc378bca609f747795e185d25accf4489
+2026-07-30-private-agent-send.md: a35a0e2dcf9117b08803145da6f68bbbb1b5bd64
+2026-07-30-private-agent-send.zh.md: bc6eaace35a0e50176fe7e23c811fc78396b2f11

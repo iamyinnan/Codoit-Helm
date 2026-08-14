@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Materializes a standalone, self-contained copy of the `@deepseek-ai/dsh`
+ * Materializes a standalone, self-contained copy of the `@codoit/cdh`
  * CLI (apps/cli) and everything its web profile resolves at runtime.
  *
  * The workspace resolves workspace packages (vendor/, packages/, apps/) as
@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url'
 
 const DESKTOP_ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const REPO_ROOT = path.join(DESKTOP_ROOT, '..')
-const OUT_ROOT = path.join(DESKTOP_ROOT, 'dist-dsh', 'root')
+const OUT_ROOT = path.join(DESKTOP_ROOT, 'dist-codoit', 'root')
 
 const CLI_DIR = path.join(REPO_ROOT, 'apps', 'cli')
 
@@ -255,12 +255,12 @@ function stripBinShims() {
 
 /**
  * Rewrite the build-machine checkout path inside client-bundle region
- * comments (`//#region \0dsh-css:<repo-absolute-path>` — tsdown's CSS
+ * comments (`//#region \0cdh-css:<repo-absolute-path>` — tsdown's CSS
  * virtual-module markers, cosmetic only) to a repo-relative form, so no
  * local username or directory layout leaks into the shipped artifact.
  */
 function scrubBuildPaths() {
-  const marker = `\\0dsh-css:${REPO_ROOT}/`
+  const marker = `\\0cdh-css:${REPO_ROOT}/`
   let rewritten = 0
   const walk = (dir) => {
     for (const entry of readdirSync(dir)) {
@@ -273,7 +273,7 @@ function scrubBuildPaths() {
       } else if (stats.isFile()) {
         const raw = readFileSync(entryPath)
         if (!raw.includes(marker)) continue
-        writeFileSync(entryPath, raw.toString('utf8').replaceAll(marker, '\\0dsh-css:'))
+        writeFileSync(entryPath, raw.toString('utf8').replaceAll(marker, '\\0cdh-css:'))
         rewritten += 1
       }
     }

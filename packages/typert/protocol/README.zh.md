@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-typert-protocol
+# @codoit/cdh-typert-protocol
 
 [English](README.md) | 中文
 

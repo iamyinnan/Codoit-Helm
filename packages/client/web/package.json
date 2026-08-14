@@ -1,13 +1,13 @@
 {
-  "name": "@deepseek-ai/dsh-client-web",
+  "name": "@codoit/cdh-client-web",
   "description": "Web shell kernel: bootWebShell (module system holding + seed table + two-stage boot + AppRoot gate + app-shell assembly entry), consumed by the apps/web vite entry",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
     "directory": "packages/client/web"
   },
   "type": "module",
@@ -27,30 +27,30 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@deepseek-ai/dsh-client-modules": "workspace:^",
-    "@deepseek-ai/dsh-client-schema-form": "workspace:^",
-    "@deepseek-ai/dsh-client-ui-attachment": "workspace:^",
-    "@deepseek-ai/dsh-client-ui-primitives": "workspace:^",
-    "@deepseek-ai/dsh-client-ui-slots": "workspace:^",
-    "@deepseek-ai/dsh-client-ui-theme": "workspace:^",
-    "@deepseek-ai/dsh-client-web-react": "workspace:^",
+    "@codoit/cdh-client-modules": "workspace:^",
+    "@codoit/cdh-client-schema-form": "workspace:^",
+    "@codoit/cdh-client-ui-attachment": "workspace:^",
+    "@codoit/cdh-client-ui-primitives": "workspace:^",
+    "@codoit/cdh-client-ui-slots": "workspace:^",
+    "@codoit/cdh-client-ui-theme": "workspace:^",
+    "@codoit/cdh-client-web-react": "workspace:^",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis-plugin-loader": "workspace:^",
-    "@deepseek-ai/dsh-client-runtime": "workspace:^",
-    "@deepseek-ai/dsh-client-test-runtime": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
+    "@codoit/cordis-plugin-loader": "workspace:^",
+    "@codoit/cdh-client-runtime": "workspace:^",
+    "@codoit/cdh-client-test-runtime": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
     "@types/react": "~18.3.1",
     "@types/react-dom": "~18.3.0",
-    "@deepseek-ai/cordis": "workspace:^",
+    "@codoit/cordis": "workspace:^",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis-plugin-loader": "workspace:^",
-    "@deepseek-ai/dsh-invariants": "workspace:^",
-    "@deepseek-ai/cordis": "workspace:^"
+    "@codoit/cordis-plugin-loader": "workspace:^",
+    "@codoit/cdh-invariants": "workspace:^",
+    "@codoit/cordis": "workspace:^"
   },
   "files": [
     "lib/index.js",

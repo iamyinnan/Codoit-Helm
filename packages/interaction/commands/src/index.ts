@@ -1,14 +1,14 @@
 /**
  * Plugin-owned human-command registry shared by interactive UI adapters.
- * @module @deepseek-ai/dsh-commands
+ * @module @codoit/cdh-commands
  */
 
-import { Context } from '@deepseek-ai/cordis'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import { NamedEntries, ScopedLayers } from '@deepseek-ai/dsh-scope'
-import type { ScopeKey, ScopeLayer } from '@deepseek-ai/dsh-scope'
-import type { Session, SessionEvent, SessionEventMap } from '@deepseek-ai/dsh-session'
-import { TypertRemoteService, Remote } from '@deepseek-ai/dsh-typert-protocol'
+import { Context } from '@codoit/cordis'
+import type { Agent } from '@codoit/cdh-agent'
+import { NamedEntries, ScopedLayers } from '@codoit/cdh-scope'
+import type { ScopeKey, ScopeLayer } from '@codoit/cdh-scope'
+import type { Session, SessionEvent, SessionEventMap } from '@codoit/cdh-session'
+import { TypertRemoteService, Remote } from '@codoit/cdh-typert-protocol'
 import { CommandId } from './brand.ts'
 import type {
   CommandDescriptor,
@@ -87,7 +87,7 @@ class CommandLayer implements ScopeLayer {
   }
 }
 
-declare module '@deepseek-ai/cordis' {
+declare module '@codoit/cordis' {
   interface Context {
     commands: CommandRuntime
   }

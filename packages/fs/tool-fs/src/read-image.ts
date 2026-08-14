@@ -8,18 +8,18 @@
  * tool result enters durable session history, so emitting an image on a route
  * that cannot carry it would break that route's continuation. Unknown
  * capability therefore refuses instead of relying on the adapter guard.
- * @module @deepseek-ai/dsh-tool-fs/src/read-image
+ * @module @codoit/cdh-tool-fs/src/read-image
  */
 
 import { basename, extname } from 'node:path'
-import type { Context } from '@deepseek-ai/cordis'
-import { AttachmentError, AttachmentId } from '@deepseek-ai/dsh-attachment'
-import type { ImageAttachmentRef, ImageMediaType } from '@deepseek-ai/dsh-attachment'
-import { createUserMessage } from '@deepseek-ai/dsh-llm'
-import type { ContentBlock } from '@deepseek-ai/dsh-llm'
-import { defineTool } from '@deepseek-ai/dsh-tools'
-import type { GenericCallView, ToolExecution } from '@deepseek-ai/dsh-tools'
-import type {} from '@deepseek-ai/dsh-fs'
+import type { Context } from '@codoit/cordis'
+import { AttachmentError, AttachmentId } from '@codoit/cdh-attachment'
+import type { ImageAttachmentRef, ImageMediaType } from '@codoit/cdh-attachment'
+import { createUserMessage } from '@codoit/cdh-llm'
+import type { ContentBlock } from '@codoit/cdh-llm'
+import { defineTool } from '@codoit/cdh-tools'
+import type { GenericCallView, ToolExecution } from '@codoit/cdh-tools'
+import type {} from '@codoit/cdh-fs'
 import { resolveRegularReadTarget } from './read-target.ts'
 
 /** Extensions `read_image` accepts; magic-byte validation at the attachment service stays authoritative. */

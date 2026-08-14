@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-07-14-typescript-program-backed-semantic-gates.md
-2026-07-14-typescript-program-backed-semantic-gates.md: 91639d53b660c68ae52c7ddcef6b3f594e82273e
-2026-07-14-typescript-program-backed-semantic-gates.zh.md: 2ccb6a95185e1f666359b8b864f6ad655070a47f
+2026-07-14-typescript-program-backed-semantic-gates.md: 87c48fd5aa8deb79756e832a7c37a2b73a8871fa
+2026-07-14-typescript-program-backed-semantic-gates.zh.md: a87387d98f14c9157a5559818d2442b0e16d62a6

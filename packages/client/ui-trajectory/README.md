@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-client-ui-trajectory
+# @codoit/cdh-client-ui-trajectory
 
 English | [中文](README.zh.md)
 

@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-attachment
+# @codoit/cdh-attachment
 
 English | [中文](README.zh.md)
 

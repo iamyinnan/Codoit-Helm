@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/proposed/simplification/2026-07-04-prune-dead-core-spine-api.md
-2026-07-04-prune-dead-core-spine-api.md: 64c9bb00a7f26463aea6767018da8814a13133ec
-2026-07-04-prune-dead-core-spine-api.zh.md: 0666fa8b6b6228b97ade7ba91eb214db82f6bf94
+2026-07-04-prune-dead-core-spine-api.md: edc3a919fdaa21996e8324010f0c2f85d6377eeb
+2026-07-04-prune-dead-core-spine-api.zh.md: c10b773d39d976e6e6804b65362dc279b6195a21

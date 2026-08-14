@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-client-ui-primitives
+# @codoit/cdh-client-ui-primitives
 
 [English](README.md) | 中文
 

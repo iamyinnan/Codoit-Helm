@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from 'vitest'
-import { AttachmentId } from '@deepseek-ai/dsh-attachment'
-import type { AttachmentStore, ImageAttachmentRef } from '@deepseek-ai/dsh-attachment'
-import { CallId, createMessage, createUserMessage } from '@deepseek-ai/dsh-llm'
-import type { ContentBlock, GenerateOptions, Message } from '@deepseek-ai/dsh-llm'
+import { AttachmentId } from '@codoit/cdh-attachment'
+import type { AttachmentStore, ImageAttachmentRef } from '@codoit/cdh-attachment'
+import { CallId, createMessage, createUserMessage } from '@codoit/cdh-llm'
+import type { ContentBlock, GenerateOptions, Message } from '@codoit/cdh-llm'
 import { toPiContext } from '../src/context.ts'
 import { toPiAssistant } from '../src/replay.ts'
 

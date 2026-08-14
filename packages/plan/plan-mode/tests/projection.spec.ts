@@ -10,17 +10,17 @@
  */
 
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import AgentRegistry from '@deepseek-ai/dsh-agent'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import SessionStore from '@deepseek-ai/dsh-session'
-import type { Session } from '@deepseek-ai/dsh-session'
-import SystemPrompt from '@deepseek-ai/dsh-system-prompt'
-import ToolRuntime from '@deepseek-ai/dsh-tools'
-import SessionProjectionRegistry from '@deepseek-ai/dsh-session-projection'
-import UserQuestionService from '@deepseek-ai/dsh-user-questions'
-import { CommandId } from '@deepseek-ai/dsh-commands/brand'
-import PlanModeController from '@deepseek-ai/dsh-plan-mode'
+import { Context } from '@codoit/cordis'
+import AgentRegistry from '@codoit/cdh-agent'
+import type { Agent } from '@codoit/cdh-agent'
+import SessionStore from '@codoit/cdh-session'
+import type { Session } from '@codoit/cdh-session'
+import SystemPrompt from '@codoit/cdh-system-prompt'
+import ToolRuntime from '@codoit/cdh-tools'
+import SessionProjectionRegistry from '@codoit/cdh-session-projection'
+import UserQuestionService from '@codoit/cdh-user-questions'
+import { CommandId } from '@codoit/cdh-commands/brand'
+import PlanModeController from '@codoit/cdh-plan-mode'
 
 interface Bench {
   ctx: Context

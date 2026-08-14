@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-client-ui-settings
+# @codoit/cdh-client-ui-settings
 
 [English](README.md) | 中文
 

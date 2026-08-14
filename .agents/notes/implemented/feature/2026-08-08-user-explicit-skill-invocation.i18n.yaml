@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-08-user-explicit-skill-invocation.md
-2026-08-08-user-explicit-skill-invocation.md: 6e70c67f771afeec881bdd8ad5c5322cc9190dfe
-2026-08-08-user-explicit-skill-invocation.zh.md: 473cea802958d73193930db3ee50db497ed43499
+2026-08-08-user-explicit-skill-invocation.md: 0343d80bbf4e9da3009dff8205cb8019fa1165c3
+2026-08-08-user-explicit-skill-invocation.zh.md: 7ea95b911c7fc0e4035658668f6ccc3788ffeabe

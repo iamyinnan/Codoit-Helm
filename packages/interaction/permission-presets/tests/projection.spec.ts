@@ -10,16 +10,16 @@
  */
 
 import { describe, expect, it, vi } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import SessionStore, { SessionId } from '@deepseek-ai/dsh-session'
-import type { Session } from '@deepseek-ai/dsh-session'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import { createScope } from '@deepseek-ai/dsh-scope'
-import SessionProjectionRegistry from '@deepseek-ai/dsh-session-projection'
-import CommandRuntime from '@deepseek-ai/dsh-commands'
-import PermissionPresetService from '@deepseek-ai/dsh-permission-presets'
-import type { Config } from '@deepseek-ai/dsh-permission-presets'
-import ApprovalService from '@deepseek-ai/dsh-user-approval'
+import { Context } from '@codoit/cordis'
+import SessionStore, { SessionId } from '@codoit/cdh-session'
+import type { Session } from '@codoit/cdh-session'
+import type { Agent } from '@codoit/cdh-agent'
+import { createScope } from '@codoit/cdh-scope'
+import SessionProjectionRegistry from '@codoit/cdh-session-projection'
+import CommandRuntime from '@codoit/cdh-commands'
+import PermissionPresetService from '@codoit/cdh-permission-presets'
+import type { Config } from '@codoit/cdh-permission-presets'
+import ApprovalService from '@codoit/cdh-user-approval'
 
 async function harness(options: { withPermission?: boolean; config?: Config } = {}): Promise<{ ctx: Context; session: Session }> {
   const ctx = new Context()

@@ -1,13 +1,13 @@
 import { describe, expect, it, vi } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import Loader from '@deepseek-ai/cordis-plugin-loader'
-import AgentRegistry, { Inbox } from '@deepseek-ai/dsh-agent'
-import type { Agent, AgentStatus } from '@deepseek-ai/dsh-agent'
-import CommandRuntime from '@deepseek-ai/dsh-commands'
-import GoalService from '@deepseek-ai/dsh-goal'
-import type { GoalRef } from '@deepseek-ai/dsh-goal'
-import SessionStore, { Session, SessionId } from '@deepseek-ai/dsh-session'
-import * as commandGoal from '@deepseek-ai/dsh-command-goal'
+import { Context } from '@codoit/cordis'
+import Loader from '@codoit/cordis-plugin-loader'
+import AgentRegistry, { Inbox } from '@codoit/cdh-agent'
+import type { Agent, AgentStatus } from '@codoit/cdh-agent'
+import CommandRuntime from '@codoit/cdh-commands'
+import GoalService from '@codoit/cdh-goal'
+import type { GoalRef } from '@codoit/cdh-goal'
+import SessionStore, { Session, SessionId } from '@codoit/cdh-session'
+import * as commandGoal from '@codoit/cdh-command-goal'
 
 interface Harness {
   readonly ctx: Context
@@ -84,7 +84,7 @@ function ref(goal: NonNullable<ReturnType<GoalService['get']>>): GoalRef {
   return { id: goal.id, revision: goal.revision }
 }
 
-describe('@deepseek-ai/dsh-command-goal registration', () => {
+describe('@codoit/cdh-command-goal registration', () => {
   it('registers one global command with Loader-safe exports and disposes it', async () => {
     const test = await harness()
     expect(commandGoal.name).toBe('command-goal')

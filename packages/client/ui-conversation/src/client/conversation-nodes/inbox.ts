@@ -1,8 +1,8 @@
-import type { Context } from '@deepseek-ai/cordis'
+import type { Context } from '@codoit/cordis'
 import type {
   ConversationNodeDefinition, ConversationPreviousContext,
-} from '@deepseek-ai/dsh-client-runtime/client'
-import type { InboxTarget } from '@deepseek-ai/dsh-agent/types'
+} from '@codoit/cdh-client-runtime/client'
+import type { InboxTarget } from '@codoit/cdh-agent/types'
 
 interface InboxIdentity {
   readonly id: string

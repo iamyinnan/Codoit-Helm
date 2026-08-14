@@ -1,13 +1,13 @@
 /**
- * DeepSeek Harness desktop shell.
+ * Codoit-Helm desktop shell.
  *
- * Boots the bundled `dsh` CLI (`dsh web`) as a child process on a private
+ * Boots the bundled `codoit` CLI (`codoit web`) as a child process on a private
  * loopback port, waits for its readiness line, and opens the URL in the app
  * window. The server dies with the app; sessions and settings live in the
- * user's real `~/.dsh` home, shared with the terminal `dsh`.
+ * user's real `~/.codoit` home, shared with the terminal `codoit`.
  *
  * Bundled resource layout (see package.json "extraResources"):
- *   <resources>/dsh   deployed `@deepseek-ai/dsh` install (lib/, config/, node_modules/)
+ *   <resources>/codoit   deployed `@codoit/cdh` install (lib/, config/, node_modules/)
  *   <resources>/node  standalone Node runtime (bin/node)
  */
 
@@ -17,20 +17,20 @@ const fs = require('node:fs')
 const os = require('node:os')
 const path = require('node:path')
 
-app.setName('DeepSeek Harness')
+app.setName('Codoit-Helm')
 
-const APP_TITLE = 'DeepSeek Harness'
+const APP_TITLE = 'Codoit-Helm'
 /** How long to wait for the server's readiness line before giving up. */
 const SERVER_START_TIMEOUT_MS = 90_000
 /** Grace window after SIGTERM before the child is killed. */
 const SERVER_KILL_GRACE_MS = 4_000
 
-/** Absolute paths of the bundled Node runtime and dsh entry, for dev and packaged layouts. */
+/** Absolute paths of the bundled Node runtime and codoit entry, for dev and packaged layouts. */
 function runtimePaths() {
   const base = app.isPackaged ? process.resourcesPath : __dirname
   return {
     nodeBin: path.join(base, 'node', 'bin', 'node'),
-    dshBin: path.join(base, 'dsh', 'root', 'apps', 'cli', 'lib', 'bin.js'),
+    codoitBin: path.join(base, 'codoit', 'root', 'apps', 'cli', 'lib', 'bin.js'),
   }
 }
 
@@ -61,7 +61,7 @@ function mergedPath(inherited) {
   return parts.join(':')
 }
 
-/** Environment for the dsh server child: the app's env plus PATH/LANG repairs. */
+/** Environment for the codoit server child: the app's env plus PATH/LANG repairs. */
 function serverEnv() {
   const env = { ...process.env }
   env.PATH = mergedPath(env.PATH)
@@ -70,15 +70,15 @@ function serverEnv() {
 }
 
 /**
- * Boot `dsh web --host 127.0.0.1 --port 0` and resolve when its readiness
- * line prints (`dsh web: http://127.0.0.1:<port>` — the documented signal
+ * Boot `codoit web --host 127.0.0.1 --port 0` and resolve when its readiness
+ * line prints (`codoit web: http://127.0.0.1:<port>` — the documented signal
  * that the Loader tree settled and the /api route owner is mounted).
  * @returns the child process and the canonical local URL.
  */
 function startServer() {
   return new Promise((resolve, reject) => {
-    const { nodeBin, dshBin } = runtimePaths()
-    const child = spawn(nodeBin, [dshBin, 'web', '--host', '127.0.0.1', '--port', '0'], {
+    const { nodeBin, codoitBin } = runtimePaths()
+    const child = spawn(nodeBin, [codoitBin, 'web', '--host', '127.0.0.1', '--port', '0'], {
       cwd: os.homedir(),
       env: serverEnv(),
       stdio: ['ignore', 'pipe', 'pipe'],
@@ -91,7 +91,7 @@ function startServer() {
       fn(value)
     }
     child.stdout.on('data', (chunk) => {
-      const match = chunk.toString().match(/dsh web: (http:\/\/127\.0\.0\.1:\d+)/)
+      const match = chunk.toString().match(/codoit web: (http:\/\/127\.0\.0\.1:\d+)/)
       if (match) finish(resolve, { child, url: match[1] })
     })
     child.stderr.on('data', (chunk) => {
@@ -99,10 +99,10 @@ function startServer() {
     })
     child.on('error', (error) => finish(reject, error))
     child.on('exit', (code) => {
-      finish(reject, new Error(`dsh server exited before it was ready (code ${code ?? 'signal'}):\n${stderr.slice(-4000)}`))
+      finish(reject, new Error(`codoit server exited before it was ready (code ${code ?? 'signal'}):\n${stderr.slice(-4000)}`))
     })
     setTimeout(() => {
-      finish(reject, new Error(`dsh server did not print its readiness line within ${SERVER_START_TIMEOUT_MS / 1000}s:\n${stderr.slice(-4000)}`))
+      finish(reject, new Error(`codoit server did not print its readiness line within ${SERVER_START_TIMEOUT_MS / 1000}s:\n${stderr.slice(-4000)}`))
     }, SERVER_START_TIMEOUT_MS)
   })
 }
@@ -123,7 +123,7 @@ function statusPage(title, detail) {
       border-radius:50%; display:inline-block; vertical-align:-5px; margin-right:10px; animation:spin 1s linear infinite; }
     @keyframes spin { to { transform:rotate(360deg); } }
   </style></head><body><main>
-    <h1><span class="brand">◆</span> DeepSeek Harness</h1>
+    <h1><span class="brand">◆</span> Codoit-Helm</h1>
     <p><span class="spinner"></span>${escaped}</p>
   </main></body></html>`
 }
@@ -131,7 +131,7 @@ function statusPage(title, detail) {
 let mainWindow = null
 let server = null
 
-/** Stop the dsh server: polite SIGTERM (the CLI disposes the tree, exit 0), then SIGKILL. */
+/** Stop the codoit server: polite SIGTERM (the CLI disposes the tree, exit 0), then SIGKILL. */
 function stopServer() {
   const { child } = server ?? {}
   server = null
@@ -213,8 +213,8 @@ async function openWindow() {
   mainWindow.once('ready-to-show', () => mainWindow.show())
   mainWindow.on('closed', () => { mainWindow = null })
 
-  const { nodeBin, dshBin } = runtimePaths()
-  if (!fs.existsSync(nodeBin) || !fs.existsSync(dshBin)) {
+  const { nodeBin, codoitBin } = runtimePaths()
+  if (!fs.existsSync(nodeBin) || !fs.existsSync(codoitBin)) {
     await mainWindow.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(statusPage(
       APP_TITLE,
       'The bundled harness is missing from this build — run `npm run build` inside desktop/ first.',
@@ -223,7 +223,7 @@ async function openWindow() {
   }
 
   await mainWindow.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(statusPage(
-    APP_TITLE, 'Starting the DeepSeek Harness server…',
+    APP_TITLE, 'Starting the Codoit-Helm server…',
   ))}`)
 
   try {

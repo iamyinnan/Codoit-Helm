@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-host-plugin-inventory
+# @codoit/cdh-host-plugin-inventory
 
 [English](README.md) | 中文
 

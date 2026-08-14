@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import SessionStore, { type Session, type SessionEvent } from '@deepseek-ai/dsh-session'
-import ToolRuntime from '@deepseek-ai/dsh-tools'
-import * as ToolTodo from '@deepseek-ai/dsh-tool-todo'
-import * as TodoInvariant from '@deepseek-ai/dsh-tool-todo/invariant'
-import InvariantRegistry from '@deepseek-ai/dsh-invariants'
+import { Context } from '@codoit/cordis'
+import SessionStore, { type Session, type SessionEvent } from '@codoit/cdh-session'
+import ToolRuntime from '@codoit/cdh-tools'
+import * as ToolTodo from '@codoit/cdh-tool-todo'
+import * as TodoInvariant from '@codoit/cdh-tool-todo/invariant'
+import InvariantRegistry from '@codoit/cdh-invariants'
 
 async function setup(): Promise<Context> {
   const ctx = new Context()

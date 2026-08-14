@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { Context, Service } from '@deepseek-ai/cordis'
-import Loader from '@deepseek-ai/cordis-plugin-loader'
-import { agentEvents } from '@deepseek-ai/dsh-agent'
-import AgentLoop from '@deepseek-ai/dsh-agent-loop'
-import { mountAgentLoopTestDependencies } from '@deepseek-ai/dsh-agent-loop-testkit'
-import { CallId } from '@deepseek-ai/dsh-llm'
-import { SessionId } from '@deepseek-ai/dsh-session'
+import { Context, Service } from '@codoit/cordis'
+import Loader from '@codoit/cordis-plugin-loader'
+import { agentEvents } from '@codoit/cdh-agent'
+import AgentLoop from '@codoit/cdh-agent-loop'
+import { mountAgentLoopTestDependencies } from '@codoit/cdh-agent-loop-testkit'
+import { CallId } from '@codoit/cdh-llm'
+import { SessionId } from '@codoit/cdh-session'
 import * as toolSchedule from '../src/index.ts'
 
 class PersistenceProbe extends Service {

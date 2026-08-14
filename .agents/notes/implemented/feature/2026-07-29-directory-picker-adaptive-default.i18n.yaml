@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-07-29-directory-picker-adaptive-default.md
-2026-07-29-directory-picker-adaptive-default.md: 7ff6529bb8e445f63343b1019ac520f56b19d5e4
-2026-07-29-directory-picker-adaptive-default.zh.md: 51472e7b6d416c0d8b5cec698afe21ec932eba15
+2026-07-29-directory-picker-adaptive-default.md: 4a1a216ef549ca9b44bed10a9afe5a3d1c765dfe
+2026-07-29-directory-picker-adaptive-default.zh.md: 628f8862ecd0b89f7be43c9689c7be4842c0dd0b

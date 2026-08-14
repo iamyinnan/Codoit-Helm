@@ -11,14 +11,14 @@
  */
 
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import { createMessage } from '@deepseek-ai/dsh-llm'
-import SessionStore, { SessionId } from '@deepseek-ai/dsh-session'
-import type { Session, SessionEvent } from '@deepseek-ai/dsh-session'
-import SessionProjectionRegistry from '@deepseek-ai/dsh-session-projection'
-import * as SessionStatsPlugin from '@deepseek-ai/dsh-session-stats'
-import { sessionStatsProjectionDefinition } from '@deepseek-ai/dsh-session-stats/src/projection.ts'
-import type { SessionStatsProjection } from '@deepseek-ai/dsh-session-stats/types'
+import { Context } from '@codoit/cordis'
+import { createMessage } from '@codoit/cdh-llm'
+import SessionStore, { SessionId } from '@codoit/cdh-session'
+import type { Session, SessionEvent } from '@codoit/cdh-session'
+import SessionProjectionRegistry from '@codoit/cdh-session-projection'
+import * as SessionStatsPlugin from '@codoit/cdh-session-stats'
+import { sessionStatsProjectionDefinition } from '@codoit/cdh-session-stats/src/projection.ts'
+import type { SessionStatsProjection } from '@codoit/cdh-session-stats/types'
 
 async function harness(withStatsPlugin: boolean): Promise<{ ctx: Context; session: Session }> {
   const ctx = new Context()

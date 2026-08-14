@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-session-title
+# @codoit/cdh-session-title
 
 [English](README.md) | 中文
 

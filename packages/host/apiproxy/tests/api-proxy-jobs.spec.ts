@@ -8,17 +8,17 @@
  */
 
 import { describe, expect, it } from 'vitest'
-import { Context } from '@deepseek-ai/cordis'
-import AgentRegistry, { Inbox } from '@deepseek-ai/dsh-agent'
-import type { Agent } from '@deepseek-ai/dsh-agent'
-import SessionStore, { SessionId } from '@deepseek-ai/dsh-session'
-import type { Session } from '@deepseek-ai/dsh-session'
-import UserQuestionService from '@deepseek-ai/dsh-user-questions'
-import LocalJobRegistry from '@deepseek-ai/dsh-jobs-local'
-import type { JobOutcome } from '@deepseek-ai/dsh-jobs'
-import type { MuxFrame, RpcRequest } from '@deepseek-ai/dsh-host-apiproxy/api'
-import { RpcId } from '@deepseek-ai/dsh-host-apiproxy/api/rpc'
-import { createApiProxy } from '@deepseek-ai/dsh-host-apiproxy'
+import { Context } from '@codoit/cordis'
+import AgentRegistry, { Inbox } from '@codoit/cdh-agent'
+import type { Agent } from '@codoit/cdh-agent'
+import SessionStore, { SessionId } from '@codoit/cdh-session'
+import type { Session } from '@codoit/cdh-session'
+import UserQuestionService from '@codoit/cdh-user-questions'
+import LocalJobRegistry from '@codoit/cdh-jobs-local'
+import type { JobOutcome } from '@codoit/cdh-jobs'
+import type { MuxFrame, RpcRequest } from '@codoit/cdh-host-apiproxy/api'
+import { RpcId } from '@codoit/cdh-host-apiproxy/api/rpc'
+import { createApiProxy } from '@codoit/cdh-host-apiproxy'
 
 type JobFrame = Extract<MuxFrame, { type: 'session/jobs' }>
 
