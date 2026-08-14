@@ -467,7 +467,11 @@ describe('web e2e: long Chat scroll contract', () => {
   it.skipIf(MODE === 'record')('preserves the reader anchor when history and streaming arrive concurrently', async () => {
     await withScrollWorld({
       failureShot: 'web-e2e-chat-scroll-history-stream',
-      replay: [replayEntry(textStream(LIVE_TEXT_FIRST, LIVE_TEXT_DONE, 120))],
+      // The stream must outlast the wheel + Load-earlier interaction: at
+      // 24ms per chunk a 600-chunk stream runs ~14s, so a loaded CI runner
+      // still has the stream active when the earlier-history fetch lands
+      // (the count assertion below polls new chunks while streaming).
+      replay: [replayEntry(textStream(LIVE_TEXT_FIRST, LIVE_TEXT_DONE, 600))],
       seeds: [{ fixture: HISTORY_FIXTURE, id: HISTORY_SESSION_ID }],
     }, async (world) => {
       await openSeed(

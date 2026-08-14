@@ -189,32 +189,29 @@ jobs:
         run: |
           set -euo pipefail
           case "$RUNNER_ARCH" in
-            X64) image=quay.io/pypa/manylinux_2_28_x86_64 ;;
-            ARM64) image=quay.io/pypa/manylinux_2_28_aarch64 ;;
+            X64) image=quay.io/pypa/manylinux_2_28_x86_64; node_arch=x64 ;;
+            ARM64) image=quay.io/pypa/manylinux_2_28_aarch64; node_arch=arm64 ;;
             *) echo "::error::Unsupported Linux runner architecture $RUNNER_ARCH"; exit 1 ;;
           esac
           addon_dir="$(realpath packages/subprocess/subprocess-local/node_modules/node-pty)"
           addon="$addon_dir/build/Release/pty.node"
-          # Regenerate node-gyp's configure artifacts on the runner: a restored
-          # pnpm store can ship a node-pty build directory whose generated
-          # .target.mk files reference a layout this checkout does not have,
-          # which the containerized make below then cannot resolve. The pnpm
-          # exec path keeps node-gyp under the checkout, whose node_modules the
-          # container mounts, instead of the unmounted npx cache.
-          (cd "$addon_dir" && pnpm exec node-gyp rebuild)
-          [ -f "$addon_dir/build/Makefile" ] || {
-            echo "::error::node-pty install did not generate $addon_dir/build/Makefile"
-            exit 1
-          }
+          # Configure AND compile inside the manylinux container: a restored
+          # pnpm store can ship node-pty build artifacts whose generated
+          # .target.mk files reference a layout this checkout does not have
+          # (or miss them entirely), so the containerized make alone is not
+          # reproducible. A container-local Node + npx keeps every path the
+          # generated Makefile references inside the container's own mounts.
           docker run --rm \
             --user "$(id -u):$(id -g)" \
             -v "$PWD:$PWD" \
-            -v "$HOME/.cache/node-gyp:$HOME/.cache/node-gyp:ro" \
-            -v "$HOME/setup-pnpm:$HOME/setup-pnpm:ro" \
             -w "$addon_dir" \
             "$image" \
-            bash -euxo pipefail -c \
-              'rm -rf build/Release && make -C build -j2 BUILDTYPE=Release'
+            bash -euxo pipefail -c "
+              export HOME=/tmp
+              curl -fsSL https://nodejs.org/dist/v24.19.0/node-v24.19.0-linux-${node_arch}.tar.xz | tar -xJ -C /tmp
+              export PATH=\"/tmp/node-v24.19.0-linux-${node_arch}/bin:\$PATH\"
+              npx -y node-gyp rebuild
+            "
           [ -f "$addon" ] || { echo "::error::$addon missing after manylinux rebuild"; exit 1; }
           readelf --version-info "$addon" | tee node-pty-glibc-versions.txt
           maximum="$(sed -n 's/.*Name: GLIBC_\([0-9.]*\).*/\1/p' node-pty-glibc-versions.txt | sort -V | tail -1)"
