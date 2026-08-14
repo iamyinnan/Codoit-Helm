@@ -195,6 +195,11 @@ jobs:
           esac
           addon_dir="$(realpath packages/subprocess/subprocess-local/node_modules/node-pty)"
           addon="$addon_dir/build/Release/pty.node"
+          # Regenerate node-gyp's configure artifacts on the runner: a restored
+          # pnpm store can ship a node-pty build directory whose generated
+          # .target.mk files reference a layout this checkout does not have,
+          # which the containerized make below then cannot resolve.
+          (cd "$addon_dir" && npx node-gyp rebuild)
           [ -f "$addon_dir/build/Makefile" ] || {
             echo "::error::node-pty install did not generate $addon_dir/build/Makefile"
             exit 1

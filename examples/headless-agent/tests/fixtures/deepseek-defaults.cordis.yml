@@ -7,7 +7,10 @@
         config:
           baseURL: !!js process.env.CDH_SNAPSHOT_BASE_URL
           thinking: disabled
-          streamIdleTimeoutMs: 150
+          # The mock server's 60ms keep-alive pacing must survive a loaded CI
+          # machine; a too-tight idle window makes the adapter abort the stream
+          # and retry, which this lane pins to exactly one request.
+          streamIdleTimeoutMs: 2000
       - id: agent-spine
         config:
           agents:

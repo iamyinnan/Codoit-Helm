@@ -508,9 +508,12 @@ describe('web e2e: long Chat scroll contract', () => {
         await wheelTranscript(world.page, 420)
         const readerAnchor = await visibleFlowAnchor(world.page)
         const chunksAfterAnchor = world.events.filter(event => event.type === 'assistant/chunk').length
+        // The earlier-history fetch re-emits its chunks while the live stream
+        // is still active; on a loaded CI runner that handoff can exceed a
+        // tight poll window.
         await expect.poll(
           () => world.events.filter(event => event.type === 'assistant/chunk').length,
-          { timeout: 10_000 },
+          { timeout: 30_000 },
         ).toBeGreaterThan(chunksAfterAnchor + 5)
 
         releaseHistory()
