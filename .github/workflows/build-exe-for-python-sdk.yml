@@ -198,8 +198,10 @@ jobs:
           # Regenerate node-gyp's configure artifacts on the runner: a restored
           # pnpm store can ship a node-pty build directory whose generated
           # .target.mk files reference a layout this checkout does not have,
-          # which the containerized make below then cannot resolve.
-          (cd "$addon_dir" && npx node-gyp rebuild)
+          # which the containerized make below then cannot resolve. The pnpm
+          # exec path keeps node-gyp under the checkout, whose node_modules the
+          # container mounts, instead of the unmounted npx cache.
+          (cd "$addon_dir" && pnpm exec node-gyp rebuild)
           [ -f "$addon_dir/build/Makefile" ] || {
             echo "::error::node-pty install did not generate $addon_dir/build/Makefile"
             exit 1
