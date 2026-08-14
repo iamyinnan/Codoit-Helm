@@ -36,6 +36,7 @@ Status: implemented
 
 - 每次 master push 与每个 pull request 都会在托管 runner 上运行完整门禁矩阵；runner 分钟来自公开仓库的免费额度。
 - `windows-native` 跑在 `windows-latest` 上使用原生 `pwsh`；其步骤本就同时面向托管 Windows runner 与 self-hosted 池编写，无需改动步骤。
+- 托管 `ubuntu-latest` 镜像自带 `pwsh`，因此 pwsh 门控的快照通道（ACP `pwsh-tool-turn`、Web pwsh 终端卡片通道）现在也会在 Linux 上运行。基础 bundle 在非 Windows 平台上保持 `tool-pwsh` 行禁用，因此两条通道的 overlay 都以 `disabled: false` 重新启用该行，而不是插入重复行。
 - 上游 failover runbook 的 `CDH_CI_FAILOVER_*` 开关在此没有池支撑；若把它们设为 `selfhosted`，任务将无限排队，本仓库绝不能这样做。
 
 ## 验证

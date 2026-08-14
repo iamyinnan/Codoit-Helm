@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-08-14-fork-ci-hosted-runners.md
-2026-08-14-fork-ci-hosted-runners.md: 7623b6b08314d419350c84bef83a366d60482cc4
-2026-08-14-fork-ci-hosted-runners.zh.md: 7e6dd29e37b7bb1f36106bc2fc6dbdd243cd52a2
+2026-08-14-fork-ci-hosted-runners.md: 15a0d36201c1d24a6725d17db20d386ac9f8c61a
+2026-08-14-fork-ci-hosted-runners.zh.md: 983eae6888ef0e5bf62d2dbf4e0b7a303e35232f

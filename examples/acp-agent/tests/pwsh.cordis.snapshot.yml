@@ -34,5 +34,8 @@
     toolBash: false
     persona: You are a concise snapshot agent working in {{cwd}}.
 
+# The bundle's tool-pwsh row is disabled outside Windows; this lane needs the
+# pwsh tool on every host with a usable pwsh, so the row is re-enabled.
 - id: tool-pwsh
   name: '@codoit/cdh-tool-pwsh'
+  disabled: false

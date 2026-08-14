@@ -36,6 +36,7 @@ They cost nothing while the variable is unset, and they keep the upstream shape 
 
 - Every master push and every pull request now runs the complete gate matrix on hosted runners; runner minutes are GitHub's public-repository free tier.
 - `windows-native` runs on `windows-latest` with native `pwsh`; its steps were written for a hosted Windows runner as well as the self-hosted pool, so no step changes were needed.
+- The hosted `ubuntu-latest` image ships `pwsh`, so the pwsh-gated snapshot lanes (ACP `pwsh-tool-turn`, the web pwsh terminal-card lane) now run on Linux too. The base bundle keeps the `tool-pwsh` row disabled outside Windows, so both lanes' overlays re-enable it with `disabled: false` instead of inserting a duplicate row.
 - The upstream failover runbook's `CDH_CI_FAILOVER_*` switches have no pool behind them here; setting them to `selfhosted` would queue jobs indefinitely and must not be done on this repository.
 
 ## Verification
