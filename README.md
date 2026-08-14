@@ -39,4 +39,8 @@ npm install
 npm run build   # macOS: .app / .zip / .dmg
 ```
 
+## License
+
+[MIT](LICENSE) — forked from [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) (MIT); third-party dependencies and their licenses are disclosed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 (More project documentation is in progress.)

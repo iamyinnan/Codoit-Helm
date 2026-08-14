@@ -39,4 +39,8 @@ npm install
 npm run build   # macOS: .app / .zip / .dmg
 ```
 
+## 许可证
+
+[MIT](LICENSE)——派生自 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)（MIT）；第三方依赖及其许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
 （项目介绍待补充）
