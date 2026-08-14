@@ -54,7 +54,20 @@ if (kind === 'ordinary') {
 }
 
 await waitForFile(treeState)
-const published = JSON.parse(await readFile(treeState, 'utf8')) as { root?: unknown; descendant?: unknown }
+// The managed-tree writer may still be mid-write when the file appears;
+// a partial read here would crash the host and leave the tree state
+// permanently truncated for the test process. Poll until the state
+// parses with valid process ids.
+let published: { root?: unknown; descendant?: unknown }
+for (;;) {
+  try {
+    published = JSON.parse(await readFile(treeState, 'utf8')) as { root?: unknown; descendant?: unknown }
+    if (Number.isSafeInteger(published.root) && Number.isSafeInteger(published.descendant)) break
+  } catch (_partial) {
+    // Still being written; poll again.
+  }
+  await new Promise(resolve => setTimeout(resolve, 10))
+}
 if (!Number.isSafeInteger(published.root) || !Number.isSafeInteger(published.descendant)) {
   throw new Error('managed tree published invalid process ids')
 }

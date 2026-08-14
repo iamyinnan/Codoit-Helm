@@ -195,7 +195,7 @@ jobs:
       # hosted default matches the 4-core ubuntu-latest runner instead of
       # upstream's 16-core larger runner, so snapshot scenarios do not
       # oversubscribe child subagents and stall persistence waits.
-      CDH_SNAPSHOT_MAX_CONCURRENCY: ${{ vars.CDH_CI_FAILOVER_LINUX == 'selfhosted' && github.event.pull_request.user.login != 'dependabot[bot]' && '12' || '8' }}
+      CDH_SNAPSHOT_MAX_CONCURRENCY: ${{ vars.CDH_CI_FAILOVER_LINUX == 'selfhosted' && github.event.pull_request.user.login != 'dependabot[bot]' && '12' || '4' }}
     steps:
       - uses: actions/checkout@v6
         with:

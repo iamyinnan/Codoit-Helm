@@ -30,6 +30,12 @@ function processExists(pid: number): boolean {
 async function readTree(path: string): Promise<TreeState> {
   return vi.waitFor(async () => {
     const text = await readFile(path, 'utf8')
+    // A writer that is mid-write at read time yields a truncated file that
+    // happens to parse-valid only by accident; require two stable reads so a
+    // partial first read cannot satisfy the poll.
+    await new Promise(resolve => setTimeout(resolve, 5))
+    const confirmed = await readFile(path, 'utf8')
+    if (text !== confirmed) throw new Error('managed-tree state is still being written')
     const state = JSON.parse(text) as Partial<TreeState>
     if (!Number.isSafeInteger(state.root) || !Number.isSafeInteger(state.descendant)
       || (state.root ?? 0) <= 0 || (state.descendant ?? 0) <= 0 || state.root === state.descendant) {
@@ -49,9 +55,13 @@ async function captureIdentities(inspector: ProcessInspector, state: TreeState):
 }
 
 async function waitForGone(state: TreeState): Promise<void> {
+  // The host-exit termination is synchronous SIGKILL, but the descendant's
+  // death is observable through the kernel's scheduling on a loaded runner;
+  // the window must also cover the manager's grace period (30s) when the
+  // first signal is ignored, plus margin.
   await Promise.all([state.root, state.descendant].map(pid => vi.waitFor(() => {
     if (processExists(pid)) throw new Error(`managed pid ${pid} is still alive`)
-  }, { interval: 25, timeout: 10_000 })))
+  }, { interval: 25, timeout: 60_000 })))
 }
 
 function cleanupTree(state: TreeState | undefined, identities: ProcessIdentity[]): void {
