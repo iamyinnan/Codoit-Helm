@@ -106,21 +106,18 @@ describe('CI workflow', () => {
     expect(aggregate['runs-on']).toContain('vm-backup')
   })
 
-  it('exempts push from cancellation, so one master merge does not cancel the previous push run', () => {
+  it('cancels superseded runs so consecutive pushes do not stack hosted minutes', () => {
     const workflow = loadWorkflow('.github/workflows/ci.yml')
     if (!isRecord(workflow.jobs) || !isRecord(workflow.concurrency)) {
       throw new TypeError('CI workflow must define jobs and a workflow-level concurrency block')
     }
 
     // Cancellation applies to the whole superseded RUN, so this has to be
-    // decided at workflow level and gated on the event: a job-level group
-    // cannot exempt its job from its run being cancelled. Only push is exempt —
-    // the gate matrix takes longer than the interval between master pushes,
-    // and a cancelled push would leave the default branch without a verdict.
-    // The negated form is load-bearing: `== 'pull_request'` would also stop
-    // cancelling workflow_dispatch, and a re-dispatched runner benchmark
-    // would queue ahead of the gates instead of replacing a stale measurement.
-    expect(workflow.concurrency['cancel-in-progress']).toBe("${{ github.event_name != 'push' }}")
+    // decided at workflow level: a job-level group cannot exempt its job
+    // from its run being cancelled. The fork runs the full matrix on every
+    // push, so a newer push on the same ref must displace the older run
+    // instead of stacking minutes on the hosted free tier.
+    expect(workflow.concurrency['cancel-in-progress']).toBe(true)
 
     // The standby lanes may not carry a job-level group: it would not exempt
     // the job from run-scoped cancellation.
@@ -181,6 +178,27 @@ describe('CI workflow', () => {
       expect(job.strategy['max-parallel']).toBe(12)
       expect(job['timeout-minutes']).toBe(15)
     }
+  })
+
+  it('routes documentation-only pushes to the lightweight static workflow', () => {
+    const full = loadWorkflow('.github/workflows/ci.yml')
+    const docs = loadWorkflow('.github/workflows/ci-docs.yml')
+
+    const fullOn = full.on as Record<string, unknown>
+    const fullPush = fullOn.push as { branches?: unknown; 'paths-ignore'?: unknown }
+    expect(fullPush.branches).toEqual(['master'])
+    expect(fullPush['paths-ignore']).toContain('docs/**')
+    expect(fullPush['paths-ignore']).toContain('**.md')
+
+    const docsOn = docs.on as Record<string, unknown>
+    const docsPush = docsOn.push as { branches?: unknown; paths?: unknown }
+    expect(docsPush.branches).toEqual(['master'])
+    expect(docsPush.paths).toContain('docs/**')
+
+    const staticJob = (docs.jobs as Record<string, unknown>).static
+    expect(staticJob).toMatchObject({ 'runs-on': 'ubuntu-latest' })
+    expect(JSON.stringify(staticJob)).toContain('check:ci:static')
+    expect((docs.concurrency as Record<string, unknown>)['cancel-in-progress']).toBe(true)
   })
 
   it('keeps supported LSP source under native Windows coverage', () => {

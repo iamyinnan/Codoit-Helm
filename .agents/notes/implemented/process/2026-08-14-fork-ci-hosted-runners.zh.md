@@ -17,6 +17,7 @@ Status: implemented
 - 两条 self-hosted 待命通道保留上游形态，但加上守卫 `&& vars.CDH_CI_SELF_HOSTED_POOL == 'enabled'`，变量未设置时直接跳过。`CDH_CI_FAILOVER_LINUX` / `CDH_CI_FAILOVER_WINDOWS` 表达式保留，留给未来可能的池。
 - `all checks passed` 采用同一事件条件，继续聚合必需门禁任务。
 - `wine apt cache` 任务继续在每次 master push 预热 Wine 缓存；pull request 的 `windows` 任务（在托管 Linux 上用 Wine 跑 Windows Node）消费它。
+- 节省托管分钟数：同一 ref 上的新运行会取消其前驱（`cancel-in-progress: true`）；纯文档提交（`docs/**`、`**.md`、`.agents/**`、`website/**`、`LICENSE`、`THIRD_PARTY_NOTICES.md`）通过 `paths-ignore` 跳过完整矩阵，改跑 `ci-docs.yml` 里的轻量静态门禁。触碰代码的提交即使同时改了文档，仍会跑完整矩阵。
 
 ## 考虑过的替代方案
 

@@ -3,6 +3,17 @@ name: CI
 on:
   push:
     branches: [master]
+    # Documentation-only pushes run the lightweight static workflow
+    # (ci-docs.yml) instead of the full gate matrix. A commit touching code
+    # anywhere still triggers this workflow, even when it also edits docs.
+    paths-ignore:
+      - 'docs/**'
+      - '**.md'
+      - '**/*.i18n.yaml'
+      - '.agents/**'
+      - 'website/**'
+      - 'LICENSE'
+      - 'THIRD_PARTY_NOTICES.md'
   pull_request:
   workflow_dispatch:
     inputs:
@@ -15,21 +26,13 @@ on:
           - larger-runner-benchmark
           - consolidated-runner-benchmark
 
-# Cancel a superseded run on every event EXCEPT push. A push run carries the two
-# self-hosted standby drills, which take longer than the interval between master
-# merges, so cancelling supersedes a drill before it reaches a verdict and the
-# lane yields no readiness evidence. Must be decided here: cancellation applies
-# to the whole superseded run, so a job-level group cannot exempt its job.
-# Negated rather than `== 'pull_request'` so workflow_dispatch keeps cancelling:
-# a re-dispatched runner benchmark holds up to 12 larger runners for 15 minutes
-# and shares this group with the drills on master, so queueing it would delay
-# them. The guarantee is narrow — evaluated against the newly triggered run, so a
-# dispatch on master still cancels a mid-flight drill, and a newer pending push
-# displaces an older one. Bounds and rationale:
-# .agents/notes/implemented/process/2026-07-26-ci-failover-runbook.md
+# Always cancel a superseded run on the same ref: consecutive pushes stack
+# Actions minutes on the hosted free tier, and a newer push displaces the
+# older run's verdict for the same branch head anyway. The cancellation
+# applies to the whole superseded run; no job-level group can exempt a job.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name != 'push' }}
+  cancel-in-progress: true
 
 permissions:
   contents: read

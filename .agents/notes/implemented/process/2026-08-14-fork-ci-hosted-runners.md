@@ -17,6 +17,7 @@ The fork's `ci.yml` adapts the upstream design instead of keeping it:
 - The two self-hosted standby lanes keep their upstream shape but gain the guard `&& vars.CDH_CI_SELF_HOSTED_POOL == 'enabled'`, so they skip while the repository variable is unset. The `CDH_CI_FAILOVER_LINUX` / `CDH_CI_FAILOVER_WINDOWS` expressions stay in place for a future pool.
 - `all checks passed` follows the same event condition and keeps aggregating the required gate jobs.
 - The `wine apt cache` job keeps warming the Wine cache on master pushes; the pull-request `windows` job (Windows Node under Wine on hosted Linux) consumes it.
+- Hosted minutes are conserved: every run on the same ref cancels its predecessor (`cancel-in-progress: true`), and documentation-only pushes (`docs/**`, `**.md`, `.agents/**`, `website/**`, `LICENSE`, `THIRD_PARTY_NOTICES.md`) skip the full matrix via `paths-ignore` and run the lightweight static gates in `ci-docs.yml` instead. A commit touching code still runs the full matrix even when it also edits docs.
 
 ## Alternatives considered
 
