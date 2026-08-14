@@ -25,16 +25,13 @@ name: E2E (real DeepSeek API)
 # The fork/secret model and its public-repo implications are recorded in
 # .agents/notes/implemented/testing/2026-06-19-real-api-e2e-ci.md.
 #
-# Note: scheduled triggers are auto-disabled after 60 days of repo inactivity;
-# push/pull_request/workflow_dispatch act as backstops.
+# Fork adaptation: this repository runs the real-API suite manually only.
+# The fork has no DEEPSEEK_API_KEY_EXTERNAL secret by default, and the
+# preflight hard-fails without it, so automatic push/PR/schedule triggers
+# would burn hosted minutes on a guaranteed failure every time. Configure
+# the secret, then dispatch this workflow when real-API evidence is wanted.
 on:
   workflow_dispatch:
-  push:
-    branches: [main, master]
-  pull_request:
-  schedule:
-    # 00:17 UTC nightly = 08:17 Asia/Shanghai — off the top-of-hour cron stampede.
-    - cron: '17 0 * * *'
 
 # Cancel a superseded PR run (it is on a stale commit); never cancel a
 # push/schedule run — it is already producing the post-merge/nightly signal.
