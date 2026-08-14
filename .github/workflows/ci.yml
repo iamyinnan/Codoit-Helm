@@ -125,7 +125,10 @@ jobs:
       # shares one 64-core VM across six always-on runner instances, so each
       # instance may use eight while keeping the worst case at 8 × 6 = 48
       # workers; process-bound suites remain isolated in forks.
-      CDH_COVERAGE_MAX_WORKERS: ${{ vars.CDH_CI_FAILOVER_LINUX == 'selfhosted' && github.event.pull_request.user.login != 'dependabot[bot]' && '8' || '4' }}
+      # Two workers on the 4-core hosted runner leave the process-bound
+      # suites' child processes CPU headroom; coverage instrumentation makes
+      # every worker saturate more than a plain test worker would.
+      CDH_COVERAGE_MAX_WORKERS: ${{ vars.CDH_CI_FAILOVER_LINUX == 'selfhosted' && github.event.pull_request.user.login != 'dependabot[bot]' && '8' || '2' }}
       CDH_GATE_CONCURRENCY: '3'
     steps:
       - uses: actions/checkout@v6
