@@ -6,7 +6,7 @@
 
 本目录是对官方 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) 仓库（MIT，位于本仓库根目录）的薄打包层。harness 代码、其插件架构与 Web UI 均为上游之作；`desktop/` 下的内容只是把它们封装成原生应用。通过 `git fetch upstream && git merge upstream/master` 保持同步。
 
-[Codoit-Helm](https://github.com/letsgo-yinnan/Codoit-Helm) Web 界面的原生 macOS 桌面应用。它捆绑已构建的 `codoit` CLI、其完整运行时依赖闭包、已构建的前端产物与独立的 Node.js v24 运行时；启动时在应用内部的私有回环端口上引导 `codoit web`，并在原生窗口中打开 UI。无需终端、无需开发服务器、无需浏览器。
+[Codoit-Helm](https://github.com/iamyinnan/Codoit-Helm) Web 界面的原生 macOS 桌面应用。它捆绑已构建的 `codoit` CLI、其完整运行时依赖闭包、已构建的前端产物与独立的 Node.js v24 运行时；启动时在应用内部的私有回环端口上引导 `codoit web`，并在原生窗口中打开 UI。无需终端、无需开发服务器、无需浏览器。
 
 会话、设置与凭据存放在终端 `codoit` 使用的同一个 `~/.codoit` home 中，因此应用能看到你已有的会话与 API key。
 

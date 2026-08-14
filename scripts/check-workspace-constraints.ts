@@ -46,7 +46,7 @@ const repositoryUrl = 'git+https://github.com/codoit-helm/codoit-helm.git'
  * {@link repositoryUrl}, which the Landlock packages keep because npm resolves
  * their trusted publishing against the repository that runs the workflow.
  */
-const publishedRepositoryUrl = 'git+https://github.com/letsgo-yinnan/Codoit-Helm.git'
+const publishedRepositoryUrl = 'git+https://github.com/iamyinnan/Codoit-Helm.git'
 /** Directories whose packages this repository publishes: one release member each. */
 const releaseMemberDirectory = /^(?:packages\/[^/]+\/[^/]+|apps\/[^/]+|vendor\/[^/]+)$/
 

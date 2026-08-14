@@ -16,7 +16,7 @@ Codoit-Helm is a plugin-based agent harness, an independent derivative of [deeps
 To run from a repository checkout:
 
 ```sh
-git clone https://github.com/letsgo-yinnan/Codoit-Helm.git
+git clone https://github.com/iamyinnan/Codoit-Helm.git
 cd Codoit-Helm
 pnpm install
 pnpm run build

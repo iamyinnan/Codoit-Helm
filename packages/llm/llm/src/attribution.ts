@@ -40,7 +40,7 @@ export interface AppIdentity {
 export const APP_IDENTITY: AppIdentity = {
   product: 'codoit-helm',
   version,
-  url: 'https://github.com/letsgo-yinnan/Codoit-Helm',
+  url: 'https://github.com/iamyinnan/Codoit-Helm',
 }
 
 /**

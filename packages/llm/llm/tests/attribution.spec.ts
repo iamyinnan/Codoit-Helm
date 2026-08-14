@@ -21,7 +21,7 @@ describe('APP_IDENTITY', () => {
     expect(APP_IDENTITY).toEqual({
       product: 'codoit-helm',
       version: manifest.version,
-      url: 'https://github.com/letsgo-yinnan/Codoit-Helm',
+      url: 'https://github.com/iamyinnan/Codoit-Helm',
     })
   })
 })
@@ -29,7 +29,7 @@ describe('APP_IDENTITY', () => {
 describe('userAgent', () => {
   it('renders product/version with the +url comment', () => {
     expect(userAgent()).toBe(
-      `codoit-helm/${manifest.version} (+https://github.com/letsgo-yinnan/Codoit-Helm)`,
+      `codoit-helm/${manifest.version} (+https://github.com/iamyinnan/Codoit-Helm)`,
     )
   })
 

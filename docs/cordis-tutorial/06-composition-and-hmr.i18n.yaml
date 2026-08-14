@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/cordis-tutorial/06-composition-and-hmr.md
-06-composition-and-hmr.md: 3763cbd7ec73ef519d8cf6902bb9771511bc2c2d
-06-composition-and-hmr.zh.md: 666410852edaa898fad2a31d0b19ce43fd4a8236
+06-composition-and-hmr.md: 949ba6be4ee7d973592e5c338d8bff13272b9699
+06-composition-and-hmr.zh.md: e66708c17a0b2ecf79f9596e4e5eb769d1780653

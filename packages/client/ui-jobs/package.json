@@ -39,7 +39,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/letsgo-yinnan/Codoit-Helm.git",
+    "url": "git+https://github.com/iamyinnan/Codoit-Helm.git",
     "directory": "packages/client/ui-jobs"
   },
   "publishConfig": {

@@ -16,7 +16,7 @@ Codoit-Helm 是一个插件化的智能体宿主（agent harness），以 [deeps
 在仓库检出目录中运行：
 
 ```sh
-git clone https://github.com/letsgo-yinnan/Codoit-Helm.git
+git clone https://github.com/iamyinnan/Codoit-Helm.git
 cd Codoit-Helm
 pnpm install
 pnpm run build

@@ -2,5 +2,5 @@
 # side as of the last confirmed-consistent state. Both languages carry equal authority;
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/cordis-tutorial/index.md
-index.md: 3a4db58c66ddc9f10a637b6642ee402e19a46102
-index.zh.md: 41769543ea427755e5330d4b333ba0668b84ce64
+index.md: 5abe2dc35f03054088035512c63dba53ff8bda83
+index.zh.md: ef5e40f660f4c1a282759d9d0bf326e1305aa935

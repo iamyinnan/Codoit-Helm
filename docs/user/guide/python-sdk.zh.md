@@ -17,7 +17,7 @@
 克隆仓库以使用其中的可运行示例，创建虚拟环境，并安装 SDK 及其同版本内置运行时：
 
 ```sh
-git clone https://github.com/letsgo-yinnan/Codoit-Helm.git
+git clone https://github.com/iamyinnan/Codoit-Helm.git
 cd codoit-helm
 python -m venv .venv
 . .venv/bin/activate

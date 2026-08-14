@@ -85,14 +85,14 @@ describe('codoit badge assembled snapshot', () => {
 
       - Local PNG: [\`cdh-badge.png\`](cdh-badge.png), 726×120 source image; render at 121×20
       - Shields.io image URL: \`https://img.shields.io/badge/powered_by-cdh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white\`
-      - Project URL: \`https://github.com/letsgo-yinnan/Codoit-Helm\`
+      - Project URL: \`https://github.com/iamyinnan/Codoit-Helm\`
 
       ## Markdown
 
       Use this linked badge in Markdown:
 
       \`\`\`markdown
-      [![](https://img.shields.io/badge/powered_by-cdh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/letsgo-yinnan/Codoit-Helm)
+      [![](https://img.shields.io/badge/powered_by-cdh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/iamyinnan/Codoit-Helm)
       \`\`\`
 
       If attribution should not be linked, use:
@@ -124,14 +124,14 @@ describe('codoit badge assembled snapshot', () => {
 
       - Local PNG: [\`cdh-badge.png\`](cdh-badge.png), 726×120 source image; render at 121×20
       - Shields.io image URL: \`https://img.shields.io/badge/powered_by-cdh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white\`
-      - Project URL: \`https://github.com/letsgo-yinnan/Codoit-Helm\`
+      - Project URL: \`https://github.com/iamyinnan/Codoit-Helm\`
 
       ## Markdown
 
       Use this linked badge in Markdown:
 
       \`\`\`markdown
-      [![](https://img.shields.io/badge/powered_by-cdh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/letsgo-yinnan/Codoit-Helm)
+      [![](https://img.shields.io/badge/powered_by-cdh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/iamyinnan/Codoit-Helm)
       \`\`\`
 
       If attribution should not be linked, use:

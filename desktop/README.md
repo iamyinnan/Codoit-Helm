@@ -11,7 +11,7 @@ its plugin architecture, and its web UI are upstream's work; everything
 under `desktop/` only wraps them into a native app. Keep the two in sync
 with `git fetch upstream && git merge upstream/master`.
 
-A native macOS desktop app for the [Codoit-Helm](https://github.com/letsgo-yinnan/Codoit-Helm) web surface. It bundles the built `codoit` CLI, its full runtime dependency closure, the built frontend dist, and a standalone Node.js v24 runtime; on launch it boots `codoit web` on a private loopback port inside the app and opens the UI in a native window. No terminal, no dev server, no browser.
+A native macOS desktop app for the [Codoit-Helm](https://github.com/iamyinnan/Codoit-Helm) web surface. It bundles the built `codoit` CLI, its full runtime dependency closure, the built frontend dist, and a standalone Node.js v24 runtime; on launch it boots `codoit web` on a private loopback port inside the app and opens the UI in a native window. No terminal, no dev server, no browser.
 
 Sessions, settings, and credentials live in the same `~/.codoit` home your terminal `codoit` uses, so the app sees your existing sessions and API key.
 
